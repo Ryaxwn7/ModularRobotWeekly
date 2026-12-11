@@ -4923,8 +4923,8 @@
       "doi_url": "https://doi.org/10.1007/s44443-026-01113-7",
       "summary": "Multi-robot coverage path planning (MCPP) has gained increasing attention in agricultural automation. In various agricultural applications, employing heterogeneous multi-robot systems to perform coverage tasks better aligns with complex task requirements. However, due to the heterogeneous characteristics and kinematic constraints, optimizing the number of robots and their coverage paths under task requirements remai...",
       "abstract": "Multi-robot coverage path planning (MCPP) has gained increasing attention in agricultural automation. In various agricultural applications, employing heterogeneous multi-robot systems to perform coverage tasks better aligns with complex task requirements. However, due to the heterogeneous characteristics and kinematic constraints, optimizing the number of robots and their coverage paths under task requirements remains a critical issue. Most existing MCPP methods are designed for homogeneous multi-robot systems or assume a fixed number of robots— the former inapplicable to heterogeneous systems, and the latter prone to wasting robotic resources. To address these challenges, this paper proposes a resource-optimized multi-robot coverage path planning method for heterogeneous multi-robot systems. First, we develop a generalized Reed-Shepp (RS) model. This model introduces intermediate variables to simplify the original RS path combinations, thereby reducing computational complexity. Second, we propose the HMEC algorithm specifically designed for heterogeneous multi-robot systems. HMEC optimizes the computation process through a knowledge reuse mechanism and is capable of determining the (near-)minimum heterogeneous robot fleet required to complete a coverage task, along with their corresponding coverage paths. We evaluate the HMEC algorithm against baseline and state-of-the-art algorithms under various target environments, robot fleets, and task requirements. Experimental results demonstrate that HMEC consistently identifies the minimum number of robots required to complete the coverage task, achieving up to 25% savings in robotic resources in the best-case scenario.",
-      "figure_url": "",
-      "figure_alt": "Main figure for HMEC: a robot number optimization algorithm for coverage path planning with heterogeneous multiple robots",
+      "figure_url": "./assets/papers/be69c714a098663565d0.png",
+      "figure_alt": "Fig. 1",
       "authors": [
         "Lin Li",
         "Xing Zhou",
@@ -4945,7 +4945,9 @@
         "system",
         "theory"
       ],
-      "score": 8.78
+      "score": 8.78,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs44443-026-01113-7/MediaObjects/44443_2026_1113_Fig1_HTML.png",
+      "figure_page_url": "https://link.springer.com/article/10.1007/s44443-026-01113-7"
     },
     {
       "id": "doi:10.1007/s44443-026-01192-6",
