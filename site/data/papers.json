@@ -1,18 +1,317 @@
 {
-  "updated_at": "2026-12-11T17:40:05",
+  "updated_at": "2026-12-17T01:30:51",
   "repository_url": "https://github.com/Ryaxwn7/ModularRobotWeekly",
   "papers": [
     {
-      "id": "doi:10.1007/s44430-026-00056-y",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Morphology aware route selection for reconfigurable robot navigation in constrained environments",
-      "url": "https://doi.org/10.1007/s44430-026-00056-y",
-      "doi": "10.1007/s44430-026-00056-y",
-      "doi_url": "https://doi.org/10.1007/s44430-026-00056-y",
+      "id": "doi:10.48550/arxiv.2510.22821",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Analytical Swarm Chemistry: Characterization and Analysis of Emergent Swarm Behaviors",
+      "url": "https://arxiv.org/abs/2510.22821",
+      "doi": "10.48550/arXiv.2510.22821",
+      "doi_url": "https://doi.org/10.48550/arXiv.2510.22821",
+      "summary": "Analytical Swarm Chemistry combines macrostate definitions and phase-diagram analysis to identify parameter regions that produce emergent milling and diffusion, with preliminary validation on real robots.",
+      "abstract": "This framework makes emergent swarm behavior more predictable by treating controller parameters as thermodynamic variables, mapping behavior regions in parameter space, and checking their correspondence to real-robot observations.",
+      "abstract_source": "arxiv",
+      "abstract_source_url": "https://arxiv.org/abs/2510.22821",
+      "figure_url": "",
+      "figure_alt": "Main figure for Analytical Swarm Chemistry: Characterization and Analysis of Emergent Swarm Behaviors",
+      "authors": [
+        "Ricardo Vega",
+        "Connor Mattson",
+        "Kevin Zhu",
+        "Daniel S. Brown",
+        "Cameron Nowzari"
+      ],
+      "published": "2025-10-26",
+      "venue": "arXiv",
+      "publisher": "Cornell University",
+      "source": "consensus",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "swarm_self_organization_emergence"
+      ],
+      "tags": [
+        "swarm",
+        "emergence",
+        "phase-diagram",
+        "real-robot-validation",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 8.4
+    },
+    {
+      "id": "doi:10.48550/arxiv.2610.10521",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Trend formation with sparse global sampling",
+      "url": "https://arxiv.org/abs/2610.10521",
+      "doi": "10.48550/arXiv.2610.10521",
+      "doi_url": "https://doi.org/10.48550/arXiv.2610.10521",
+      "summary": "A sparse-sampling coordination rule produces nematic order in simulation and a 15-robot differential-drive swarm, with an analytical criterion for the ordering regime.",
+      "abstract": "The work studies how randomly sampling a small subset of peers can create information-efficient global alignment. It derives a condition for ordering and validates the mechanism on a differential-drive robot swarm.",
+      "abstract_source": "arxiv",
+      "abstract_source_url": "https://arxiv.org/abs/2610.10521",
+      "figure_url": "",
+      "figure_alt": "Main figure for Trend formation with sparse global sampling",
+      "authors": [
+        "Sarath Sankar",
+        "Abhijit Sinha",
+        "Shankar Ghosh",
+        "Vikram Tripathi",
+        "Amitava Bhattacharya"
+      ],
+      "published": "2026-10-07",
+      "venue": "arXiv",
+      "publisher": "Cornell University",
+      "source": "consensus",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "swarm_self_organization_emergence"
+      ],
+      "tags": [
+        "swarm",
+        "self-organization",
+        "collective-behavior",
+        "communication",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 8.6
+    },
+    {
+      "id": "doi:10.5194/isprs-archives-l-2-w1-2026-153-2026",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Low Cost Metrology for Control of Dual Hexapod Robots using ROS2",
+      "url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
+      "doi": "10.5194/isprs-archives-l-2-w1-2026-153-2026",
+      "doi_url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
+      "summary": "Industrial manufacturing is increasingly interested in deploying multi-robot systems in more complex scenarios. However motion capture systems optimised for dynamic targets trade-off on positional accuracy and cost versus high-accuracy large volume (LVM) photogrammetry approaches, primarily currently used for single-target work. This work addresses this gap by integrating low-cost CMOS cameras simultaneously trackin...",
+      "abstract": "Industrial manufacturing is increasingly interested in deploying multi-robot systems in more complex scenarios. However motion capture systems optimised for dynamic targets trade-off on positional accuracy and cost versus high-accuracy large volume (LVM) photogrammetry approaches, primarily currently used for single-target work. This work addresses this gap by integrating low-cost CMOS cameras simultaneously tracking at 2hz two Sym´etrie hexapod platforms coordinated via the ROS2 framework. We show that closed loop corrections reduces position error and reduces inter-hexapod error by up to 0.24 mm RMS. Validation is performed by laser tracker combined with a demonstration of coordinated motion.",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
+      "figure_url": "",
+      "figure_alt": "Main figure for Low Cost Metrology for Control of Dual Hexapod Robots using ROS2",
+      "authors": [
+        "Mickey Li",
+        "James Tudor",
+        "Vijay Pawar",
+        "Aled Hooson",
+        "Stuart Robson"
+      ],
+      "published": "2026-12-14",
+      "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+      "publisher": "Copernicus Publications",
+      "source": "openalex",
+      "topics": [
+        "swarm_intelligence_robotics"
+      ],
+      "tags": [
+        "control",
+        "system",
+        "swarm"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 7.58
+    },
+    {
+      "id": "doi:10.1007/s11701-026-04318-0",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Robotic transabdominal preperitoneal (rTAPP) versus robotic preperitoneal extended totally extraperitoneal repair (rPeTEP) of primary midline ventral hernia using a modular robotic system: a single-surgeon comparative cohort study",
+      "url": "https://doi.org/10.1007/s11701-026-04318-0",
+      "doi": "10.1007/s11701-026-04318-0",
+      "doi_url": "https://doi.org/10.1007/s11701-026-04318-0",
       "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
       "abstract": "",
       "abstract_source": "",
       "abstract_source_url": "",
+      "figure_url": "",
+      "figure_alt": "Main figure for Robotic transabdominal preperitoneal (rTAPP) versus robotic preperitoneal extended totally extraperitoneal repair (rPeTEP) of primary midline ventral hernia using a modular robotic system: a single-surgeon comparative cohort study",
+      "authors": [
+        "Magan Mehrotra",
+        "Anurag Pasula"
+      ],
+      "published": "2026-12-14",
+      "venue": "Journal of Robotic Surgery",
+      "publisher": "Springer Science and Business Media LLC",
+      "source": "crossref",
+      "topics": [
+        "modular_reconfigurable_robotics"
+      ],
+      "tags": [
+        "system",
+        "reconfiguration"
+      ],
+      "content_types": [],
+      "score": 4.5
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80978-8",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Modular iontronic robots enable on-demand electrostimulation to accelerate intestinal wound healing",
+      "url": "https://doi.org/10.1038/s41467-026-80978-8",
+      "doi": "10.1038/s41467-026-80978-8",
+      "doi_url": "https://doi.org/10.1038/s41467-026-80978-8",
+      "summary": "Abstract Intestinal wound healing is severely constrained by the dynamic gastrointestinal environment and the limitations of existing therapies. Here, we present a reconfigurable modular iontronic robot assembled from discrete solid-liquid hybrid units that separately contain low- and high-salinity solutions, a salt bridge, and a therapeutic payload. The integrated system enables on-demand drug release and localized...",
+      "abstract": "Abstract Intestinal wound healing is severely constrained by the dynamic gastrointestinal environment and the limitations of existing therapies. Here, we present a reconfigurable modular iontronic robot assembled from discrete solid-liquid hybrid units that separately contain low- and high-salinity solutions, a salt bridge, and a therapeutic payload. The integrated system enables on-demand drug release and localized electrical stimulation to accelerate intestinal wound healing. Each hybrid unit incorporates a magnetically controlled ferrofluid membrane that serves both as a mechanical encapsulation layer for stable drug retention and on-demand release and as a reversible ionic valve for ON/OFF ionic transport driven by the salinity gradient. Under magnetic dipolar interactions, the robots can undergo controlled in situ assembly into diverse two- and three-dimensional architectures, while series and parallel configurations enable tunable voltage and current outputs, respectively. In vitro experiments demonstrated good biocompatibility and promoted intestinal epithelial cell proliferation, whereas in vivo studies further validated controllable delivery, in situ assembly, and selective gentamicin release in New Zealand rabbits, as well as suppressed inflammation and enhanced tissue repair in Sprague-Dawley rats. This work provides a strategy for developing modular robots, miniature iontronic systems, and multifunctional therapeutic platforms for deep-organ disease treatment.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.1038/s41467-026-80978-8",
+      "figure_url": "",
+      "figure_alt": "Main figure for Modular iontronic robots enable on-demand electrostimulation to accelerate intestinal wound healing",
+      "authors": [
+        "Zhongguo Ren",
+        "Chen Xin",
+        "Zengsheng Li",
+        "Xiao Xiao",
+        "Yuxin Liu",
+        "Changsheng Wu",
+        "Mingchao Zhang",
+        "Wei Peng Yong",
+        "Mengmeng Sun"
+      ],
+      "published": "2026-12-13",
+      "venue": "Nature Communications",
+      "publisher": "Springer Science and Business Media LLC",
+      "source": "crossref",
+      "topics": [
+        "modular_reconfigurable_robotics"
+      ],
+      "tags": [
+        "control",
+        "reconfiguration",
+        "system"
+      ],
+      "content_types": [],
+      "score": 8.96
+    },
+    {
+      "id": "doi:10.5281/zenodo.25166093",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Controlled Hopf Judder in Eusocial Foraging and Autonomous Robot Swarms (CICD Supplementary Mathematical Application 1)",
+      "url": "https://doi.org/10.5281/zenodo.25166093",
+      "doi": "10.5281/zenodo.25166093",
+      "doi_url": "https://doi.org/10.5281/zenodo.25166093",
+      "summary": "Complexity and Information Compression Dynamics (CICD) Supplementary Mathematical Application 1 | Version 1.0 Working Paper | 13 December 2026 Computational Verification and Experimental Residual Calculus for Monograph Box A.1 This working paper inaugurates the Supplementary Mathematical Applications series—a rapid-turnaround computational, empirical, and falsification track running parallel to the theoretical Suppl...",
+      "abstract": "Complexity and Information Compression Dynamics (CICD) Supplementary Mathematical Application 1 | Version 1.0 Working Paper | 13 December 2026 Computational Verification and Experimental Residual Calculus for Monograph Box A.1 This working paper inaugurates the Supplementary Mathematical Applications series—a rapid-turnaround computational, empirical, and falsification track running parallel to the theoretical Supplementary Technical Notes under Complexity and Information Compression Dynamics (CICD). Whereas the Technical Notes develop multi-domain theoretical extensions across thermodynamics and, among other things, living organisms, frontier artificial intelligence, and institutional governance, each Supplementary Mathematical Application isolates a single falsifiable prediction from the CICD canon, harmonizes its governing equations with current canon amendments, derives bench-ready perturbation diagnostics, aligns the mechanism against published empirical literature, and verifies the predicted phase transition via executable multi-agent simulations. Supplementary Mathematical Application 1 directly addresses Box A.1 of foundational monograph Complexity and Information Compression Dynamics (CICD) (Version 1.0, Section 5, Subsection A.5, p. 37; Zenodo DOI: 10.5281/zenodo.24352429), which specifies a zero-free-parameter empirical falsification protocol at the intersection of Corollary 2.2 (Low-Entropy Interface Kill Switches) and Corollary 2.4 (The High-Latency Monolith Prohibition). Canon Harmonization & Midpoint Invariance (Section 1): Consolidates the main-body arguments from Section 4.2 on eusocial superorganisms and harmonizes Monograph Appendix A.3 with the 21 November 2026 Subcritical Hopf Amendment (γ_react(σ) = σγ₀, σ_crit(Φ) = min(1, π/[2γ₀τ(Φ)])), proving that Box A.1's midpoint saturation (σ = 0.50) preserves exact numerical invariance across the amendment while transcribing the corollary proofs, verbatim Box A.1 specification, and Hopf Blueprint Audit. The Experimental Residual Corollary (Section 2): Derives Corollary A1.1 (τ_crit,pert ≈ π/(2σγ₀) + κ_rep/(σ²γ₀²) − τ_hw), showing that small empirical threshold offsets in physical testbeds act as an active diagnostic filter distinguishing zero-lag steric collision stiffening (κ_rep > 0) from unmodeled hardware or wireless packet lag (τ_hw > 0) without adding free parameters to the leading-order law. Cross-Substrate Empirical Alignment (Section 3): Maps CICD bifurcation predictions against documented field biology in army ants (Wheeler, 1910; Beebe, 1921; Schneirla, 1944) and mixed-reality swarm robotics experiments (Edwards et al., 2020). Hybrid DDE & N = 50 Spatial Verification (Section 4): Executes two standalone hybrid reduced-order delay-differential equation (DDE) and N = 50 spatial multi-agent simulations. The biological foraging swarm calibrates at γ_eff,cal = 0.02499 s⁻¹ (predicting τ_crit,pred = 62.86 s) and snaps discontinuously at τ = 63.0 s (+0.22%) into a locked circular ant mill (M_mill = 1.000, T_obs = 252.06 s = 4.01τ_crit), while the steric differential-drive robot swarm calibrates in situ at τ_crit,pred = 59.14 s and snaps at τ = 64.0 s (+8.2%, inside the ±10% Box A.1 pass band, and within +0.12 s of Corollary A1.1's prediction τ_crit,pert = 63.88 s). Bench Execution Protocol (Section 5): Provides five operational controls for experimental teams running physical optical-trail ant arenas or differential-drive/ASV swarm testbeds, including subcritical hysteretic recovery below σ_reset(Φ). Correspondence: peterallen.cicd@proton.me",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.5281/zenodo.25166093",
+      "figure_url": "",
+      "figure_alt": "Main figure for Controlled Hopf Judder in Eusocial Foraging and Autonomous Robot Swarms (CICD Supplementary Mathematical Application 1)",
+      "authors": [
+        "Peter Robert Allen"
+      ],
+      "published": "2026-12-13",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "source": "openalex",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "swarm_self_organization_emergence",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "collective_dynamics",
+        "control",
+        "structure",
+        "swarm",
+        "system",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design",
+        "structure_design"
+      ],
+      "score": 4.9
+    },
+    {
+      "id": "doi:10.3390/app162412336",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Visibility-Aware Area Division for Multi-Robot Inspection Path Planning with Heterogeneous Line-of-Sight Sensors",
+      "url": "https://doi.org/10.3390/app162412336",
+      "doi": "10.3390/app162412336",
+      "doi_url": "https://doi.org/10.3390/app162412336",
+      "summary": "This paper presents a visibility-aware area division for multi-robot inspection, in which a team must see, rather than visit, every free cell of an occupancy grid with range-limited line-of-sight sensors, and the robots may differ in sensing radius and speed, as ground and aerial robots do. Instead of balancing areas, the proposed planner balances inspection times: it plans an inspection route for every sub-area of...",
+      "abstract": "This paper presents a visibility-aware area division for multi-robot inspection, in which a team must see, rather than visit, every free cell of an occupancy grid with range-limited line-of-sight sensors, and the robots may differ in sensing radius and speed, as ground and aerial robots do. Instead of balancing areas, the proposed planner balances inspection times: it plans an inspection route for every sub-area of an affinity propagation division, then resizes and reassigns the sub-areas until these times balance. Team post-optimization and re-planning remove redundant work and relieve the robot that finishes last, without ever leaving a cell unseen. The planner was evaluated against nine baselines on 216 simulated maps (up to 48,000 free cells) with 2 to 24 robots. With five four-robot teams, its plans finished 4.4–7.3 times sooner than full coverage, and area-based divisions, decoupled planners, and a greedy insertion, given the same post-optimization, needed on average 11–80% more time. Restarted for equal computation time, the insertion needed 7–12% more. The team re-planning accounts for most of this lead: with it, four single-run baselines remained up to 8% behind, the restarted insertion performed on par, and area-based sizing lengthened plans by 1–2%, against 6–17% before it.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.3390/app162412336",
+      "figure_url": "",
+      "figure_alt": "Main figure for Visibility-Aware Area Division for Multi-Robot Inspection Path Planning with Heterogeneous Line-of-Sight Sensors",
+      "authors": [
+        "Nikolaos Baras",
+        "Dimitris Ziouzios",
+        "Minas Dasygenis"
+      ],
+      "published": "2026-12-12",
+      "venue": "Applied Sciences",
+      "publisher": "MDPI AG",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics"
+      ],
+      "tags": [
+        "algorithm",
+        "perception",
+        "swarm"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 8.18
+    },
+    {
+      "id": "doi:10.1002/adrr.202600004",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Comparison of Different Optimization Algorithms in the Automatic Modular Design of Control Software for Robot Swarms",
+      "url": "https://doi.org/10.1002/adrr.202600004",
+      "doi": "10.1002/adrr.202600004",
+      "doi_url": "https://doi.org/10.1002/adrr.202600004",
+      "summary": "Automatic modular design has proven to be a viable approach to designing control software for robot swarms. Although at the core of any automatic design method there is always an optimization algorithm, little research has been devoted so far to studying the impact that different optimization algorithms might have on the performance of an automatic design method. In this work, we compare model‐free and model‐based o...",
+      "abstract": "Automatic modular design has proven to be a viable approach to designing control software for robot swarms. Although at the core of any automatic design method there is always an optimization algorithm, little research has been devoted so far to studying the impact that different optimization algorithms might have on the performance of an automatic design method. In this work, we compare model‐free and model‐based optimization algorithms in the context of the automatic modular design of control software for robot swarms. To that end, we consider a model‐free, neuro‐evolutionary design method, one model‐free, automatic modular design method, and two model‐based, automatic modular design methods. The results indicate that all optimization algorithms considered are able to produce viable control software in simulation. Additionally, all three automatic modular design methods cross the so‐called reality gap reliably, while the neuro‐evolutionary approach suffers most strongly when assessed on real robots. When comparing model‐based and model‐free automatic modular design algorithms, both discover similar strategies, but model‐based algorithms tend to find slightly better parameter configurations, with an average increase in performance of 21%. However, this advantage comes at the cost of increased computational effort, corresponding to nearly twice the time needed to compute solutions on a single CPU core. Our results provide further evidence that the ability to transfer reliably across the reality gap is intrinsic to the automatic modular design philosophy, rather than any particular optimization algorithm. Compared to model‐free optimization algorithms, model‐based ones promise better performance at the expense of additional computational overhead for model‐keeping.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.1002/adrr.202600004",
+      "figure_url": "",
+      "figure_alt": "Main figure for Comparison of Different Optimization Algorithms in the Automatic Modular Design of Control Software for Robot Swarms",
+      "authors": [
+        "Jonas Kuckling",
+        "Holger H. Hoos",
+        "Thomas Stützle",
+        "Mauro Birattari"
+      ],
+      "published": "2026-12-12",
+      "venue": "Advanced Robotics Research",
+      "publisher": "Wiley",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics"
+      ],
+      "tags": [
+        "algorithm",
+        "control",
+        "reconfiguration",
+        "swarm",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 5.46
+    },
+    {
+      "id": "doi:10.1007/s44430-026-00056-y",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Morphology aware route selection for reconfigurable robot navigation in constrained environments",
+      "url": "https://doi.org/10.1007/s44430-026-00056-y",
+      "doi": "10.1007/s44430-026-00056-y",
+      "doi_url": "https://doi.org/10.1007/s44430-026-00056-y",
+      "summary": "Reconfigurable robots can adjust their footprint to cross narrow passages, but the effect of morphology on route selection is less clear. We investigate navigation on a discrete position–heading–morphology graph with seven terminal configurations of a four-module planar robot. A prespecified 24-scenario benchmark was evaluated using grid refinement, conservative collision checks, route-first ablations, a tie-complet...",
+      "abstract": "Reconfigurable robots can adjust their footprint to cross narrow passages, but the effect of morphology on route selection is less clear. We investigate navigation on a discrete position–heading–morphology graph with seven terminal configurations of a four-module planar robot. A prespecified 24-scenario benchmark was evaluated using grid refinement, conservative collision checks, route-first ablations, a tie-complete projection-gap audit, and matched continuous shortcutting. On the fine lattice, $$I\\leftrightarrow L$$ improved on Fixed-L in 9/24 scenarios, and Full-7 provided an additional lexicographic benefit in 7/24. Both classifications persisted in all scenarios when the grid spacing was halved. Six true projection gaps were detected for each morphology library. Under matched continuous refinement, joint Full-7 outperformed the original route-lock comparator in 14/24 scenarios, tied in six, and was outperformed in four. An additional comparison with up to five projected route candidates recovered executable schedules in 15/24 scenarios; after the same continuous refinement, joint planning was better in three, equal in eight, and worse in four of those 15. Separate denser transition sampling preserved the 21 terminal-pair classifications, while illustrative finite action penalties reduced the value of additional morphologies. The evidence supports morphology-aware route selection under geometry that couples passage orientation and transition continuity, but not universal superiority over sequential planning.",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.1007/s44430-026-00056-y",
       "figure_url": "",
       "figure_alt": "Main figure for Morphology aware route selection for reconfigurable robot navigation in constrained environments",
       "authors": [
@@ -20,12 +319,13 @@
       ],
       "published": "2026-12-11",
       "venue": "Discover Robotics",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
+      "publisher": "Springer Science+Business Media",
+      "source": "openalex",
       "topics": [
         "modular_reconfigurable_robotics"
       ],
       "tags": [
+        "algorithm",
         "reconfiguration",
         "structure"
       ],
@@ -33,11 +333,51 @@
         "algorithm_design",
         "structure_design"
       ],
-      "score": 4.5
+      "score": 5.3
+    },
+    {
+      "id": "doi:10.51244/ijrsi.2026.1311000233",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Blockchain Consensus for Swarm Robotics: A Requirement-Driven Review of Security, Scalability and Efficiency",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1311000233",
+      "doi": "10.51244/ijrsi.2026.1311000233",
+      "doi_url": "https://doi.org/10.51244/ijrsi.2026.1311000233",
+      "summary": "In a swarm network, consensus is required for robots to maintain a shared mission state without relying on centralised server control. In blockchain-enabled swarm robotics, consensus supports immutable shared records, fault-tolerant coordination, and distributed state management. Most existing consensus mechanisms were not designed with robot swarms in mind. They were developed for digital currency networks and bloc...",
+      "abstract": "In a swarm network, consensus is required for robots to maintain a shared mission state without relying on centralised server control. In blockchain-enabled swarm robotics, consensus supports immutable shared records, fault-tolerant coordination, and distributed state management. Most existing consensus mechanisms were not designed with robot swarms in mind. They were developed for digital currency networks and blockchain-based business systems. They do not check whether a task is relevant to the mission before it is performed. This analysis examines ten consensus mechanisms identified through a targeted, structured search and selected as representative across three categories, using nine swarm-specific properties across security, scalability and efficiency. The protocol descriptions and published studies were examined against the swarm-specific requirements. The ten mechanisms differ in how they reach agreement, handle faulty participants and use communication and processing resources. None of them meets all nine requirements defined for robot swarms. One gap is common across all the ten mechanisms. They do not provide a pre-execution check covering both task authority and the mission or execution context, either within the consensus mechanism or through an explicitly integrated component. Further work needs to examine how such checks can be included in swarm-oriented consensus with Byzantine fault tolerance, without placing excessive communication or processing demands on robots",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.51244/ijrsi.2026.1311000233",
+      "figure_url": "",
+      "figure_alt": "Main figure for Blockchain Consensus for Swarm Robotics: A Requirement-Driven Review of Security, Scalability and Efficiency",
+      "authors": [
+        "Sathishkumar Ranganathan",
+        "Muralindran Mariappan",
+        "Karthigayan Muthukaruppan",
+        "Ari Happonen"
+      ],
+      "published": "2026-12-11",
+      "venue": "International journal of research and scientific innovation",
+      "publisher": "",
+      "source": "openalex",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "control",
+        "review",
+        "structure",
+        "swarm",
+        "system",
+        "theory"
+      ],
+      "content_types": [
+        "review"
+      ],
+      "score": 4.28
     },
     {
       "id": "doi:10.17973/mmsj.2026_12_2026090",
-      "report_id": "robotics_research_20261211_174005",
+      "report_id": "robotics_research_20261217_013051",
       "title": "PERFORMANCE EVALUATION OF ZEROMQ-BASED COMMUNICATION IN A VIRTUAL MULTI-ROBOT ENVIRONMENT",
       "url": "https://doi.org/10.17973/mmsj.2026_12_2026090",
       "doi": "10.17973/mmsj.2026_12_2026090",
@@ -6505,83 +6845,6 @@
         "algorithm_design"
       ],
       "score": 7.6
-    },
-    {
-      "id": "doi:10.1103/rt97-ncmf",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Informational Memory Shapes Collective Behavior in Intelligent Swarms",
-      "url": "https://doi.org/10.1103/rt97-ncmf",
-      "doi": "10.1103/rt97-ncmf",
-      "doi_url": "https://doi.org/10.1103/rt97-ncmf",
-      "summary": "实验性二维无人机群将局部碰撞记忆与二元决策耦合，展示了记忆深度可调的自发极化、叉形分岔与相变，为具信息记忆的机器人群体自组织提供物理模型。",
-      "abstract": "We present an experimental and theoretical study of 2-D swarms in which collective behavior emerges from direct local mechanical coupling and information exchange. Each air-table drone integrates memories of local past collisions, producing memory-induced symmetry breaking, pitchfork-bifurcated spin collectives, and switching between collective states.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Informational Memory Shapes Collective Behavior in Intelligent Swarms",
-      "authors": [
-        "Shengkai Li",
-        "Trung V. Phan",
-        "Luca Di Carlo",
-        "Gao Wang",
-        "Van H. Do",
-        "Elia Mikhail",
-        "Robert H. Austin",
-        "Liyu Liu"
-      ],
-      "published": "2026-04-03",
-      "venue": "Physical Review Letters",
-      "publisher": "American Physical Society",
-      "source": "consensus",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "swarm",
-        "self_organization",
-        "emergence",
-        "phase_transition",
-        "collective_dynamics"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 9.1,
-      "citation_count": 7
-    },
-    {
-      "id": "doi:10.1109/tcds.2025.3598690",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "A Minimal Model for Emergent Collective Behaviors in Autonomous Robotic Multiagent Systems",
-      "url": "https://doi.org/10.1109/TCDS.2025.3598690",
-      "doi": "10.1109/TCDS.2025.3598690",
-      "doi_url": "https://doi.org/10.1109/TCDS.2025.3598690",
-      "summary": "面向机器人集群的最简局部交互模型，以相对位置、速度与局部密度生成可避碰的群集和编队行为，并以参数调控支持能量感知的相态切换。",
-      "abstract": "This article proposes a minimal model for autonomous robotic multiagent systems using relative positions, velocities, and local density. Two tunable offsets generate spatially flexible, collision-free swarming and flocking, with energy-aware control for phase transitions between behaviors.",
-      "figure_url": "",
-      "figure_alt": "Main figure for A Minimal Model for Emergent Collective Behaviors in Autonomous Robotic Multiagent Systems",
-      "authors": [
-        "Hossein Barghi Jond"
-      ],
-      "published": "2026-04-01",
-      "venue": "IEEE Transactions on Cognitive and Developmental Systems",
-      "publisher": "IEEE",
-      "source": "consensus",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "swarm",
-        "self_organization",
-        "collective_dynamics",
-        "phase_transition",
-        "control"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.8,
-      "citation_count": 9
     }
   ]
 }
