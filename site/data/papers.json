@@ -1,194 +1,7 @@
 {
-  "updated_at": "2026-12-17T01:30:51",
+  "updated_at": "2026-12-17T17:29:35",
   "repository_url": "https://github.com/Ryaxwn7/ModularRobotWeekly",
   "papers": [
-    {
-      "id": "doi:10.48550/arxiv.2510.22821",
-      "report_id": "robotics_research_20261217_013051",
-      "title": "Analytical Swarm Chemistry: Characterization and Analysis of Emergent Swarm Behaviors",
-      "url": "https://arxiv.org/abs/2510.22821",
-      "doi": "10.48550/arXiv.2510.22821",
-      "doi_url": "https://doi.org/10.48550/arXiv.2510.22821",
-      "summary": "Analytical Swarm Chemistry combines macrostate definitions and phase-diagram analysis to identify parameter regions that produce emergent milling and diffusion, with preliminary validation on real robots.",
-      "abstract": "This framework makes emergent swarm behavior more predictable by treating controller parameters as thermodynamic variables, mapping behavior regions in parameter space, and checking their correspondence to real-robot observations.",
-      "abstract_source": "arxiv",
-      "abstract_source_url": "https://arxiv.org/abs/2510.22821",
-      "figure_url": "",
-      "figure_alt": "Main figure for Analytical Swarm Chemistry: Characterization and Analysis of Emergent Swarm Behaviors",
-      "authors": [
-        "Ricardo Vega",
-        "Connor Mattson",
-        "Kevin Zhu",
-        "Daniel S. Brown",
-        "Cameron Nowzari"
-      ],
-      "published": "2025-10-26",
-      "venue": "arXiv",
-      "publisher": "Cornell University",
-      "source": "consensus",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "swarm",
-        "emergence",
-        "phase-diagram",
-        "real-robot-validation",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.4
-    },
-    {
-      "id": "doi:10.48550/arxiv.2610.10521",
-      "report_id": "robotics_research_20261217_013051",
-      "title": "Trend formation with sparse global sampling",
-      "url": "https://arxiv.org/abs/2610.10521",
-      "doi": "10.48550/arXiv.2610.10521",
-      "doi_url": "https://doi.org/10.48550/arXiv.2610.10521",
-      "summary": "A sparse-sampling coordination rule produces nematic order in simulation and a 15-robot differential-drive swarm, with an analytical criterion for the ordering regime.",
-      "abstract": "The work studies how randomly sampling a small subset of peers can create information-efficient global alignment. It derives a condition for ordering and validates the mechanism on a differential-drive robot swarm.",
-      "abstract_source": "arxiv",
-      "abstract_source_url": "https://arxiv.org/abs/2610.10521",
-      "figure_url": "",
-      "figure_alt": "Main figure for Trend formation with sparse global sampling",
-      "authors": [
-        "Sarath Sankar",
-        "Abhijit Sinha",
-        "Shankar Ghosh",
-        "Vikram Tripathi",
-        "Amitava Bhattacharya"
-      ],
-      "published": "2026-10-07",
-      "venue": "arXiv",
-      "publisher": "Cornell University",
-      "source": "consensus",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "swarm",
-        "self-organization",
-        "collective-behavior",
-        "communication",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.6
-    },
-    {
-      "id": "doi:10.5194/isprs-archives-l-2-w1-2026-153-2026",
-      "report_id": "robotics_research_20261217_013051",
-      "title": "Low Cost Metrology for Control of Dual Hexapod Robots using ROS2",
-      "url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
-      "doi": "10.5194/isprs-archives-l-2-w1-2026-153-2026",
-      "doi_url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
-      "summary": "Industrial manufacturing is increasingly interested in deploying multi-robot systems in more complex scenarios. However motion capture systems optimised for dynamic targets trade-off on positional accuracy and cost versus high-accuracy large volume (LVM) photogrammetry approaches, primarily currently used for single-target work. This work addresses this gap by integrating low-cost CMOS cameras simultaneously trackin...",
-      "abstract": "Industrial manufacturing is increasingly interested in deploying multi-robot systems in more complex scenarios. However motion capture systems optimised for dynamic targets trade-off on positional accuracy and cost versus high-accuracy large volume (LVM) photogrammetry approaches, primarily currently used for single-target work. This work addresses this gap by integrating low-cost CMOS cameras simultaneously tracking at 2hz two Sym´etrie hexapod platforms coordinated via the ROS2 framework. We show that closed loop corrections reduces position error and reduces inter-hexapod error by up to 0.24 mm RMS. Validation is performed by laser tracker combined with a demonstration of coordinated motion.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-153-2026",
-      "figure_url": "",
-      "figure_alt": "Main figure for Low Cost Metrology for Control of Dual Hexapod Robots using ROS2",
-      "authors": [
-        "Mickey Li",
-        "James Tudor",
-        "Vijay Pawar",
-        "Aled Hooson",
-        "Stuart Robson"
-      ],
-      "published": "2026-12-14",
-      "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
-      "publisher": "Copernicus Publications",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "control",
-        "system",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.58
-    },
-    {
-      "id": "doi:10.1007/s11701-026-04318-0",
-      "report_id": "robotics_research_20261217_013051",
-      "title": "Robotic transabdominal preperitoneal (rTAPP) versus robotic preperitoneal extended totally extraperitoneal repair (rPeTEP) of primary midline ventral hernia using a modular robotic system: a single-surgeon comparative cohort study",
-      "url": "https://doi.org/10.1007/s11701-026-04318-0",
-      "doi": "10.1007/s11701-026-04318-0",
-      "doi_url": "https://doi.org/10.1007/s11701-026-04318-0",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Robotic transabdominal preperitoneal (rTAPP) versus robotic preperitoneal extended totally extraperitoneal repair (rPeTEP) of primary midline ventral hernia using a modular robotic system: a single-surgeon comparative cohort study",
-      "authors": [
-        "Magan Mehrotra",
-        "Anurag Pasula"
-      ],
-      "published": "2026-12-14",
-      "venue": "Journal of Robotic Surgery",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "system",
-        "reconfiguration"
-      ],
-      "content_types": [],
-      "score": 4.5
-    },
-    {
-      "id": "doi:10.1038/s41467-026-80978-8",
-      "report_id": "robotics_research_20261217_013051",
-      "title": "Modular iontronic robots enable on-demand electrostimulation to accelerate intestinal wound healing",
-      "url": "https://doi.org/10.1038/s41467-026-80978-8",
-      "doi": "10.1038/s41467-026-80978-8",
-      "doi_url": "https://doi.org/10.1038/s41467-026-80978-8",
-      "summary": "Abstract Intestinal wound healing is severely constrained by the dynamic gastrointestinal environment and the limitations of existing therapies. Here, we present a reconfigurable modular iontronic robot assembled from discrete solid-liquid hybrid units that separately contain low- and high-salinity solutions, a salt bridge, and a therapeutic payload. The integrated system enables on-demand drug release and localized...",
-      "abstract": "Abstract Intestinal wound healing is severely constrained by the dynamic gastrointestinal environment and the limitations of existing therapies. Here, we present a reconfigurable modular iontronic robot assembled from discrete solid-liquid hybrid units that separately contain low- and high-salinity solutions, a salt bridge, and a therapeutic payload. The integrated system enables on-demand drug release and localized electrical stimulation to accelerate intestinal wound healing. Each hybrid unit incorporates a magnetically controlled ferrofluid membrane that serves both as a mechanical encapsulation layer for stable drug retention and on-demand release and as a reversible ionic valve for ON/OFF ionic transport driven by the salinity gradient. Under magnetic dipolar interactions, the robots can undergo controlled in situ assembly into diverse two- and three-dimensional architectures, while series and parallel configurations enable tunable voltage and current outputs, respectively. In vitro experiments demonstrated good biocompatibility and promoted intestinal epithelial cell proliferation, whereas in vivo studies further validated controllable delivery, in situ assembly, and selective gentamicin release in New Zealand rabbits, as well as suppressed inflammation and enhanced tissue repair in Sprague-Dawley rats. This work provides a strategy for developing modular robots, miniature iontronic systems, and multifunctional therapeutic platforms for deep-organ disease treatment.",
-      "abstract_source": "crossref",
-      "abstract_source_url": "https://doi.org/10.1038/s41467-026-80978-8",
-      "figure_url": "",
-      "figure_alt": "Main figure for Modular iontronic robots enable on-demand electrostimulation to accelerate intestinal wound healing",
-      "authors": [
-        "Zhongguo Ren",
-        "Chen Xin",
-        "Zengsheng Li",
-        "Xiao Xiao",
-        "Yuxin Liu",
-        "Changsheng Wu",
-        "Mingchao Zhang",
-        "Wei Peng Yong",
-        "Mengmeng Sun"
-      ],
-      "published": "2026-12-13",
-      "venue": "Nature Communications",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "control",
-        "reconfiguration",
-        "system"
-      ],
-      "content_types": [],
-      "score": 8.96
-    },
     {
       "id": "doi:10.5281/zenodo.25166093",
       "report_id": "robotics_research_20261217_013051",
@@ -3501,6 +3314,46 @@
         "algorithm_design"
       ],
       "score": 5.18
+    },
+    {
+      "id": "doi:10.48550/arxiv.2610.10521",
+      "report_id": "robotics_research_20261217_013051",
+      "title": "Trend formation with sparse global sampling",
+      "url": "https://doi.org/10.48550/arXiv.2610.10521",
+      "doi": "10.48550/arXiv.2610.10521",
+      "doi_url": "https://doi.org/10.48550/arXiv.2610.10521",
+      "summary": "A sparse-sampling coordination rule produces nematic order in simulation and a 15-robot differential-drive swarm, with an analytical criterion for the ordering regime.",
+      "abstract": "The work studies how randomly sampling a small subset of peers can create information-efficient global alignment. It derives a condition for ordering and validates the mechanism on a differential-drive robot swarm.",
+      "abstract_source": "arxiv",
+      "abstract_source_url": "https://arxiv.org/abs/2610.10521",
+      "figure_url": "",
+      "figure_alt": "Main figure for Trend formation with sparse global sampling",
+      "authors": [
+        "Sarath Sankar",
+        "Abhijit Sinha",
+        "Shankar Ghosh",
+        "Vikram Tripathi",
+        "Amitava Bhattacharya"
+      ],
+      "published": "2026-10-07",
+      "venue": "arXiv",
+      "publisher": "Cornell University",
+      "source": "consensus",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "swarm",
+        "self-organization",
+        "collective-behavior",
+        "communication",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 8.6
     },
     {
       "id": "doi:10.1108/ir-03-2026-0130",
@@ -6845,6 +6698,29 @@
         "algorithm_design"
       ],
       "score": 7.6
+    },
+    {
+      "id": "doi:10.48550/arxiv.2610.31929",
+      "report_id": "robotics_research_20261217_172935",
+      "title": "Robotic Budding: From Homogeneous Cells to Diverse Morphologies in Physical Self-Reproduction",
+      "url": "https://arxiv.org/abs/2610.31929",
+      "doi": "10.48550/arXiv.2610.31929",
+      "doi_url": "https://doi.org/10.48550/arXiv.2610.31929",
+      "summary": "A standardized magnetic-docking modular robot demonstrates budding-style physical self-reproduction into distinct morphologies, establishing a hardware benchmark for repeated module collection, docking, and separation.",
+      "abstract": "A single standardized module with a magnetic docking interface and two actuated joints folds from a planar state into multiple three-dimensional morphologies. Hardware demonstrations show a parent robot collecting and docking spare modules to build and separate a structurally identical offspring, although the current procedure is teleoperated.",
+      "abstract_source": "arxiv",
+      "abstract_source_url": "https://arxiv.org/abs/2610.31929",
+      "figure_url": "",
+      "figure_alt": "Main figure for Robotic Budding: From Homogeneous Cells to Diverse Morphologies in Physical Self-Reproduction",
+      "authors": ["Siyuan Zhang", "Junyan Liu", "Wanglin He", "Hod Lipson"],
+      "published": "2026-10-29",
+      "venue": "arXiv",
+      "publisher": "Cornell University",
+      "source": "consensus",
+      "topics": ["modular_reconfigurable_robotics"],
+      "tags": ["modular", "docking", "self-reconfiguration", "morphology", "hardware"],
+      "content_types": ["structure_design", "algorithm_design"],
+      "score": 8.2
     }
   ]
 }
