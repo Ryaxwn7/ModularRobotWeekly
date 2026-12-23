@@ -1,7 +1,83 @@
 {
-  "updated_at": "2026-12-17T17:29:35",
+  "updated_at": "2026-12-24T02:56:44",
   "repository_url": "https://github.com/Ryaxwn7/ModularRobotWeekly",
   "papers": [
+    {
+      "id": "doi:10.1002/aisy.70701",
+      "report_id": "robotics_research_20261224_025644",
+      "title": "DotBot Simulator: A Network‐Aware Simulation of Large‐Scale Robot Swarms",
+      "url": "https://doi.org/10.1002/aisy.70701",
+      "doi": "10.1002/aisy.70701",
+      "doi_url": "https://doi.org/10.1002/aisy.70701",
+      "summary": "DotBots are centimeter‐scale differential‐drive robots built for a 1000‐DotBot indoor testbed. Rather than on onboard sensing, they relying on infrastructure. An optical lighthouse localization system allows a DotBot to compute its own position, and a time‐synchronized channel hopping (TSCH) link layer over Bluetooth Low Energy (BLE) connects up to 102 DotBots per one gateway. This paper presents DotBot Simulator, w...",
+      "abstract": "DotBots are centimeter‐scale differential‐drive robots built for a 1000‐DotBot indoor testbed. Rather than on onboard sensing, they relying on infrastructure. An optical lighthouse localization system allows a DotBot to compute its own position, and a time‐synchronized channel hopping (TSCH) link layer over Bluetooth Low Energy (BLE) connects up to 102 DotBots per one gateway. This paper presents DotBot Simulator, which couples the DotBots’ motion with a slot‐level model of that network. Each simulated DotBot runs the firmware’s control code, and the simulated network sits behind the same gateway interface as the real one. The controller and experiment code are the same for the real and simulated DotBots. We first show that simulated single‐robot and multirobot motion matches real robots. We then run a network collective behavior, on 10 DotBots and their simulated twins driving in concentric circles, keeping the constant distance between the DotBots on the circle. The simulator reproduces how the DotBots converge to even spacing in the ring and the timing of the network. It reproduces the rings breaking up again after converging only when the measured link loss is modeled. With lossless links, the DotBot twins formation never breaks up. Finally, in simulation, from 2 to 102 DotBots on one gateway, a growing share of rings fail to converge above 40 DotBots on TSCH. A higher link loss moves this limit to fewer DotBots, while with an ideal network accounting only for motion, every ring converges for every number of DotBots. DotBot Simulator is open‐source and part of the 1000‐DotBot testbed.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.1002/aisy.70701",
+      "figure_url": "",
+      "figure_alt": "Main figure for DotBot Simulator: A Network‐Aware Simulation of Large‐Scale Robot Swarms",
+      "authors": [
+        "Trifun Savić",
+        "Alexandre Abadie",
+        "William Pereira",
+        "Geovane Fedrecheski",
+        "Mališa Vučinić",
+        "Thomas Watteyne",
+        "Filip Maksimovic"
+      ],
+      "published": "2026-12-21",
+      "venue": "Advanced Intelligent Systems",
+      "publisher": "Wiley",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "control",
+        "system",
+        "theory",
+        "swarm",
+        "perception"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 7.78
+    },
+    {
+      "id": "doi:10.3390/app162412509",
+      "report_id": "robotics_research_20261224_025644",
+      "title": "GPU-Accelerated Simulation and Automated Critical-Point Detection for Leader–Follower Swarms: Informed-Agent Thresholds and Communication Topology Calibrated to Starling Flocks",
+      "url": "https://doi.org/10.3390/app162412509",
+      "doi": "10.3390/app162412509",
+      "doi_url": "https://doi.org/10.3390/app162412509",
+      "summary": "Drone and robot swarms often rely on a few informed members to keep them aligned, yet how many are needed, and how the communication rule matters, is rarely quantified under realistic conditions. We addressed this with a Vicsek model of 3000 agents in which informed agents (heading noise 0.10) are mixed with uninformed agents (noise 0.50), with density, perception range and speed calibrated to starling field data. G...",
+      "abstract": "Drone and robot swarms often rely on a few informed members to keep them aligned, yet how many are needed, and how the communication rule matters, is rarely quantified under realistic conditions. We addressed this with a Vicsek model of 3000 agents in which informed agents (heading noise 0.10) are mixed with uninformed agents (noise 0.50), with density, perception range and speed calibrated to starling field data. GPU simulations used a periodic cell list and an exact k-nearest-neighbour search, both checked against brute force. An adaptive Binder-cumulant bisection located critical points in 7–8 runs, not 25–41 grid points. About 10% informed agents ordered the swarm, and finite-size scaling over 1000–8000 agents placed the threshold for large swarms near 11%. Across noise levels, the threshold ranged from 0 to 16%; packet loss raised it only weakly, and latency or positioning error did not raise it. With range-based communication, the starling parameters lay at the order–disorder transition. Communication with the seven nearest neighbours made order 2.6 times less sensitive to density, and density independent when speed was scaled with neighbour spacing, but required about nine neighbours. These results give design rules: minimize informed agents and links, and scale speed for robustness.",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.3390/app162412509",
+      "figure_url": "",
+      "figure_alt": "Main figure for GPU-Accelerated Simulation and Automated Critical-Point Detection for Leader–Follower Swarms: Informed-Agent Thresholds and Communication Topology Calibrated to Starling Flocks",
+      "authors": [
+        "Coşkun Deniz",
+        "Mehmet Rasit Eskicioglu"
+      ],
+      "published": "2026-12-17",
+      "venue": "Applied Sciences",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "source": "openalex",
+      "topics": [
+        "swarm_intelligence_robotics"
+      ],
+      "tags": [
+        "perception",
+        "swarm",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 7.9
+    },
     {
       "id": "doi:10.5281/zenodo.25166093",
       "report_id": "robotics_research_20261217_013051",
@@ -298,44 +374,6 @@
       "score": 8.2
     },
     {
-      "id": "doi:10.1177/02783649261507695",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Rapid generative design of task-tailored manipulators",
-      "url": "https://doi.org/10.1177/02783649261507695",
-      "doi": "10.1177/02783649261507695",
-      "doi_url": "https://doi.org/10.1177/02783649261507695",
-      "summary": "Although robotic manipulators are used in an ever-growing range of applications, robot manufacturers typically follow a “one-size-fits-all” philosophy, employing identical manipulators in various settings. This often leads to suboptimal performance, as general-purpose designs fail to exploit particularities of tasks. The development of custom, task-tailored robots is hindered by long, cost-intensive development cycl...",
-      "abstract": "Although robotic manipulators are used in an ever-growing range of applications, robot manufacturers typically follow a “one-size-fits-all” philosophy, employing identical manipulators in various settings. This often leads to suboptimal performance, as general-purpose designs fail to exploit particularities of tasks. The development of custom, task-tailored robots is hindered by long, cost-intensive development cycles and the high cost of customized hardware. Recently, various computational design methods have been devised to overcome the bottleneck of human engineering. In addition, a surge of modular robots allows quick and economical adaptation to changing industrial settings. This work proposes an approach to automatically design and optimize robot morphologies tailored to a specific environment. To this end, we learn the inverse kinematics for a wide range of different manipulators. A fully differentiable framework realizes gradient-based fine-tuning of designed robots and inverse-kinematics solutions. Our generative approach, realized by a transformer that generates manipulators as a sequence of links, accelerates the generation of specialized designs from hours required by optimization-based methods to seconds. This enables rapid design synthesis directly from task specifications without requiring domain expertise or pre-collected datasets, and provides multiple candidate designs that engineers can choose from. Numerical experiments show that our approach finds robots that can navigate cluttered environments, perform well across a specified workspace, and can be adapted to different hardware constraints. Finally, we demonstrate the real-world applicability of our method by setting up a modular robot designed in simulation that successfully moves through an obstacle course.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.1177/02783649261507695",
-      "figure_url": "",
-      "figure_alt": "Main figure for Rapid generative design of task-tailored manipulators",
-      "authors": [
-        "Jonathan Külz",
-        "Sehoon Ha",
-        "Matthias Althoff"
-      ],
-      "published": "2026-12-06",
-      "venue": "The International Journal of Robotics Research",
-      "publisher": "SAGE Publishing",
-      "source": "openalex",
-      "topics": [
-        "modular_reconfigurable_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "reconfiguration",
-        "structure",
-        "system"
-      ],
-      "content_types": [
-        "algorithm_design",
-        "structure_design"
-      ],
-      "score": 7.68
-    },
-    {
       "id": "doi:10.1016/j.rineng.2026.114563",
       "report_id": "robotics_research_20261211_174005",
       "title": "Task-specific co-design of modular robotic manipulators for collision-free manipulation tasks",
@@ -551,41 +589,6 @@
       "score": 6.9
     },
     {
-      "id": "doi:10.1109/lra.2026.3746064",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Decentralized Multi-Robot Navigation in Unknown, Structurally Constrained Environments Under Limited Communication",
-      "url": "https://doi.org/10.1109/lra.2026.3746064",
-      "doi": "10.1109/lra.2026.3746064",
-      "doi_url": "https://doi.org/10.1109/lra.2026.3746064",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Decentralized Multi-Robot Navigation in Unknown, Structurally Constrained Environments Under Limited Communication",
-      "authors": [
-        "Zihao Mao",
-        "Yunheng Wang",
-        "Shenglin Li",
-        "Yi Yang",
-        "Wenjie Song"
-      ],
-      "published": "2026-12-01",
-      "venue": "IEEE Robotics and Automation Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 6.8
-    },
-    {
       "id": "doi:10.1109/lra.2026.3746104",
       "report_id": "robotics_research_20261211_174005",
       "title": "Standalone Robotics: A Network-Independent Perception-Decision-Action System for Multi-Robot Collaboration",
@@ -659,146 +662,6 @@
       "score": 4.78
     },
     {
-      "id": "doi:10.1016/j.jmsy.2026.09.027",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Research on system planning for multi-robot welding based on ARES-MOEA",
-      "url": "https://doi.org/10.1016/j.jmsy.2026.09.027",
-      "doi": "10.1016/j.jmsy.2026.09.027",
-      "doi_url": "https://doi.org/10.1016/j.jmsy.2026.09.027",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Research on system planning for multi-robot welding based on ARES-MOEA",
-      "authors": [
-        "Yongliang Gao",
-        "Xuewu Wang",
-        "Yi Hua",
-        "Xiancheng Zhang"
-      ],
-      "published": "2026-12-01",
-      "venue": "Journal of Manufacturing Systems",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.6
-    },
-    {
-      "id": "doi:10.1016/j.rineng.2026.114391",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "A ROS 2-based HMI for reconfigurable robot cells: design, implementation, and usability evaluation",
-      "url": "https://doi.org/10.1016/j.rineng.2026.114391",
-      "doi": "10.1016/j.rineng.2026.114391",
-      "doi_url": "https://doi.org/10.1016/j.rineng.2026.114391",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for A ROS 2-based HMI for reconfigurable robot cells: design, implementation, and usability evaluation",
-      "authors": [
-        "Mikel Bueno",
-        "Seemal Asif",
-        "Phil Webb",
-        "Gautham Ragunathan",
-        "Lloyd LC Tinkler"
-      ],
-      "published": "2026-12-01",
-      "venue": "Results in Engineering",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "reconfiguration"
-      ],
-      "content_types": [],
-      "score": 4.5
-    },
-    {
-      "id": "doi:10.1016/j.xjtc.2026.102589",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "First case series of robotic lung and mediastinal surgeries with modular robotic system: Surgical technique and early perioperative outcomes",
-      "url": "https://doi.org/10.1016/j.xjtc.2026.102589",
-      "doi": "10.1016/j.xjtc.2026.102589",
-      "doi_url": "https://doi.org/10.1016/j.xjtc.2026.102589",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for First case series of robotic lung and mediastinal surgeries with modular robotic system: Surgical technique and early perioperative outcomes",
-      "authors": [
-        "Joyce W.Y. Chan",
-        "Aliss T.C. Chang",
-        "Ivan C.H. Siu",
-        "Clarence H.W. Chan",
-        "Joshua K.F. Hung",
-        "Junko C.S. Chan",
-        "Rainbow W.H. Lau",
-        "Calvin S.H. Ng"
-      ],
-      "published": "2026-12-01",
-      "venue": "JTCVS Techniques",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "system",
-        "reconfiguration"
-      ],
-      "content_types": [],
-      "score": 4.5
-    },
-    {
-      "id": "doi:10.1016/j.micpro.2026.105357",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Fit4MedRob: design and preliminary validation of a modular robotic framework for hemispatial inattention rehabilitation",
-      "url": "https://doi.org/10.1016/j.micpro.2026.105357",
-      "doi": "10.1016/j.micpro.2026.105357",
-      "doi_url": "https://doi.org/10.1016/j.micpro.2026.105357",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Fit4MedRob: design and preliminary validation of a modular robotic framework for hemispatial inattention rehabilitation",
-      "authors": [
-        "Bruna Maria Vittoria Guerra",
-        "Roberto Soldi",
-        "Stefania Sozzi",
-        "Leo Russo",
-        "Micaela Schmid",
-        "Stefano Ramat"
-      ],
-      "published": "2026-12-01",
-      "venue": "Microprocessors and Microsystems",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "reconfiguration"
-      ],
-      "content_types": [],
-      "score": 4.5
-    },
-    {
       "id": "doi:10.1016/j.ijpx.2026.100631",
       "report_id": "robotics_research_20261211_174005",
       "title": "Performance of a modular robotic cluster matches skilled human operators for complex cell therapy manufacturing tasks",
@@ -851,43 +714,6 @@
       ],
       "content_types": [],
       "score": 4.5
-    },
-    {
-      "id": "doi:10.1016/j.atech.2026.102461",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Agronomy-aware multi-robot path planning in hilly orchards via improved Beluga hierarchical optimization",
-      "url": "https://doi.org/10.1016/j.atech.2026.102461",
-      "doi": "10.1016/j.atech.2026.102461",
-      "doi_url": "https://doi.org/10.1016/j.atech.2026.102461",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "abstract_source": "",
-      "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Agronomy-aware multi-robot path planning in hilly orchards via improved Beluga hierarchical optimization",
-      "authors": [
-        "Zhengkai Wu",
-        "Juhui Song",
-        "Fei Qian",
-        "Kai Xie",
-        "Xiulan Bao",
-        "Shanjun Li"
-      ],
-      "published": "2026-12-01",
-      "venue": "Smart Agricultural Technology",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.48
     },
     {
       "id": "doi:10.1016/j.jmsy.2026.08.017",
@@ -958,42 +784,6 @@
       "abstract_source_url": "https://doi.org/10.1142/s230138502850080x"
     },
     {
-      "id": "doi:10.21608/huje.2026.487465.1031",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review",
-      "url": "https://doi.org/10.21608/huje.2026.487465.1031",
-      "doi": "10.21608/huje.2026.487465.1031",
-      "doi_url": "https://doi.org/10.21608/huje.2026.487465.1031",
-      "summary": "Mobile robot path planning is essential for safe and efficient navigation in applications such as healthcare, emergency response, logistics, and autonomous transportation. However, balancing computational efficiency, path optimality, and adaptability remains challenging, particularly in dynamic and multi-robot environments. This paper reviews classical and intelligent path-planning algorithms, including graph-based,...",
-      "abstract": "Mobile robot path planning is essential for safe and efficient navigation in applications such as healthcare, emergency response, logistics, and autonomous transportation. However, balancing computational efficiency, path optimality, and adaptability remains challenging, particularly in dynamic and multi-robot environments. This paper reviews classical and intelligent path-planning algorithms, including graph-based, sampling-based, heuristic, and intelligent optimization techniques. Their operating principles, advantages, limitations, and suitability for workspace conditions are examined, with emphasis on route-oriented environments. The review discusses challenges in multi-robot coordination, energy efficiency, and real-time adaptability. Furthermore, it examines the roles of cloud and fog computing in mobile robot navigation. Although cloud computing provides computational resources, communication latency may restrict its use in time-critical applications. Fog computing offers a distributed alternative by bringing processing capabilities closer to robotic systems, potentially supporting low-latency communication and real-time decision-making. Finally, the paper identifies research gaps and future directions, highlighting the need for integrated, scalable, and energy-efficient path-planning frameworks to improve coordination and navigation in dynamic environments.",
-      "abstract_source": "crossref",
-      "abstract_source_url": "https://doi.org/10.21608/huje.2026.487465.1031",
-      "figure_url": "",
-      "figure_alt": "Main figure for Fog-Based Multi-Robot Path Planning in Route-Oriented Environments: A Comprehensive Review",
-      "authors": [
-        "Shimaa Ezzat El-Sayyad"
-      ],
-      "published": "2026-11-28",
-      "venue": "Horus University Journal of Engineering",
-      "publisher": "Egyptian Knowledge Bank",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "review",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 4.58
-    },
-    {
       "id": "doi:10.5281/zenodo.24577496",
       "report_id": "robotics_research_20261211_174005",
       "title": "Multi-Robotic Systems: A Survey of Architectures, Coordination, Task Allocation, and Learning",
@@ -1032,43 +822,6 @@
         "review"
       ],
       "score": 4.9
-    },
-    {
-      "id": "doi:10.65822/j.sasi/2027.006",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Convergence of Intelligence and Control: A Review of AI-Driven Optimization for Robotic Automation",
-      "url": "https://doi.org/10.65822/j.sasi/2027.006",
-      "doi": "10.65822/j.sasi/2027.006",
-      "doi_url": "https://doi.org/10.65822/j.sasi/2027.006",
-      "summary": "Automation and robotics are central to contemporary production, logistics, healthcare, and service delivery, yet dependable operation increasingly requires systems to respond to uncertain and changing environments. This review examines how artificial intelligence (AI), learning-based control, and mathematical optimization can be integrated with established control principles. It revisits proportional–integral–deriva...",
-      "abstract": "Automation and robotics are central to contemporary production, logistics, healthcare, and service delivery, yet dependable operation increasingly requires systems to respond to uncertain and changing environments. This review examines how artificial intelligence (AI), learning-based control, and mathematical optimization can be integrated with established control principles. It revisits proportional–integral–derivative (PID) control, model predictive control (MPC), trajectory planning, and conventional optimization before considering reinforcement learning, learned state estimation, computer vision, and vision-language-action models within the feedback loop. Particular attention is given to Bayesian optimization for controller tuning, energy-aware motion planning, safety-filtered hybrid architectures, and multi-robot coordination. Across manufacturing, intralogistics, healthcare, and collaborative service settings, data-driven methods can improve perception, adaptation, and task flexibility, while optimization provides a disciplined way to balance performance, energy, time, and constraints. These benefits are not universal: learned policies may be data-hungry, sensitive to distribution shift, difficult to interpret, and challenging to verify. Safety assurance, cybersecurity, human oversight, computational cost, and equitable access therefore remain decisive concerns. Foundation models expand high-level task interpretation, but their outputs must be grounded in robot capabilities and physical constraints. Future progress will depend on realistic benchmarks, shared datasets, formal safety layers, efficient adaptation, and human-centric design. Robust automation will emerge not from replacing classical control with AI, but from an intelligent synthesis in which learning supplies adaptability, classical control supplies predictable execution, and optimization connects the two; responsible and ethical deployment of this synthesis can improve productivity, safety, sustainability, and human well-being.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.65822/j.sasi/2027.006",
-      "figure_url": "",
-      "figure_alt": "Main figure for Convergence of Intelligence and Control: A Review of AI-Driven Optimization for Robotic Automation",
-      "authors": [],
-      "published": "2026-11-26",
-      "venue": "Science and Society Insights",
-      "publisher": "Frontier Knowledge Press",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "embodied_ai",
-        "perception",
-        "review",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 8.94
     },
     {
       "id": "doi:10.1126/sciadv.aei2845",
@@ -1343,45 +1096,6 @@
       "score": 8.88
     },
     {
-      "id": "doi:10.1016/j.rcim.2026.103469",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "A coherence-driven design framework to analyse process failure for multi-human multi-robot teams in manufacturing",
-      "url": "https://doi.org/10.1016/j.rcim.2026.103469",
-      "doi": "10.1016/j.rcim.2026.103469",
-      "doi_url": "https://doi.org/10.1016/j.rcim.2026.103469",
-      "summary": "The increasing complexity of collaborative manufacturing systems is driving the transition from dyadic human-robot interaction toward multi-human multi-robot (MH-MR) configurations. In these systems, process performance depends both on individual task execution and on the quality of interactions among multiple agents, with varying degrees of intelligence and autonomy. In such settings, human operators and robotic ag...",
-      "abstract": "The increasing complexity of collaborative manufacturing systems is driving the transition from dyadic human-robot interaction toward multi-human multi-robot (MH-MR) configurations. In these systems, process performance depends both on individual task execution and on the quality of interactions among multiple agents, with varying degrees of intelligence and autonomy. In such settings, human operators and robotic agents interact through task allocation, control signals, and shared process-state information. However, conventional failure analysis methods, such as Failure Mode, Effects and Criticality Analysis (FMECA), are primarily task-centred and do not fully capture failures arising from interaction-level misalignments. This paper proposes a coherence-driven framework for the design and analysis of MH-MR systems, where failures are interpreted as the result of coherence violations across interacting agents. The methodology is structured as a stepwise process that starts from process decomposition, introduces agent configuration, derives interactions, and identifies critical coherence requirements. Potential coherence violations are then translated into generalized failure mode categories which are subsequently structured using conventional representation tools. The approach is analysed through a case study involving the collaborative assembly of a skateboard performed by two human operators and two robotic agents. The results show that, while execution-level failures remain relevant, additional failure mechanisms emerge from coordination, communication, and collaboration among agents. The proposed framework enables a shift from task-level failure analysis to an interaction-driven design approach, providing a novel tool to support practitioners during the design of MH-MR manufacturing processes.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.1016/j.rcim.2026.103469",
-      "figure_url": "",
-      "figure_alt": "Main figure for A coherence-driven design framework to analyse process failure for multi-human multi-robot teams in manufacturing",
-      "authors": [
-        "Matteo Capponi",
-        "Aurora Sofia Di Matteo",
-        "Luca Mastrogiacomo",
-        "Fiorenzo Franceschini"
-      ],
-      "published": "2026-11-18",
-      "venue": "Robotics and Computer-Integrated Manufacturing",
-      "publisher": "Elsevier BV",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "structure",
-        "system",
-        "theory",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.68
-    },
-    {
       "id": "doi:10.1007/s10846-026-02488-5",
       "report_id": "robotics_research_20261211_174005",
       "title": "A Novel Virtual Geometry Shadowing Approach For Multi-Robot Formation Control In Dynamic Environments",
@@ -1452,43 +1166,6 @@
       "score": 4.7
     },
     {
-      "id": "doi:10.1142/s0219686728500473",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Dynamic Scheduling Optimization of Multi-Robot Collaborative Assembly Systems Combining GraphSAGE and Digital Twins",
-      "url": "https://doi.org/10.1142/s0219686728500473",
-      "doi": "10.1142/s0219686728500473",
-      "doi_url": "https://doi.org/10.1142/s0219686728500473",
-      "summary": "Scheduling lag, path conflicts, and resource overload are the common problems that a multi-robot collaborative assembly system faces under task dynamics changes, strong resource coupling, and unexpected interruptions; scheduling mechanisms struggle to capture dynamic relations among entities and to verify strategy feasibility promptly. To tackle the problem, this paper proposes a dynamic scheduling optimization fram...",
-      "abstract": "Scheduling lag, path conflicts and resource overload are the common problems that a multi-robot collaborative assembly system faces under task dynamics changes, strong resource coupling and unexpected interruptions; scheduling mechanisms struggle to capture dynamic relations among entities and to verify strategy feasibility promptly. To tackle the problem, this paper proposes a dynamic scheduling optimization framework based on GraphSAGE (Graph Sample And aggreGatE) and digital twins. Through inductive learning, the framework embeds the dynamic relations of heterogeneous entities online and handles the real-time representation and scheduling of unseen nodes. A high-fidelity closed-loop simulation environment based on a digital twin verifies the feasibility and pre-evaluates the performance of each strategy before deployment, which prevents invalid or harmful scheduling instructions from reaching the physical system. Experiments evaluate the proposed approach under different task loads, robot counts and fault disturbance scenarios against five scheduling methods. The results indicate that for high task frequency, the average task response time is 2.6 s; the average task success rate is 95.0%; the number of path conflicts is less than 3; the rate of resource contention is less than 10%; and and the average rescheduling time under a 25% sudden failure rate is 0.85 s. Ablation experiments validate the graph embedding mechanism and the twin erification module separately. This study offers a secure and robust scheduling technique for multi-robot cooperation in high-speed dynamic intelligent manufacturing environments",
-      "figure_url": "",
-      "figure_alt": "Main figure for Dynamic Scheduling Optimization of Multi-Robot Collaborative Assembly Systems Combining GraphSAGE and Digital Twins",
-      "authors": [
-        "Yunzhen Zhang",
-        "Lili Han",
-        "Cunying Zhang",
-        "Yu Liu"
-      ],
-      "published": "2026-11-13",
-      "venue": "Journal of Advanced Manufacturing Systems",
-      "publisher": "World Scientific Pub Co Pte Ltd",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "structure",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.48,
-      "abstract_source": "crossref",
-      "abstract_source_url": "https://doi.org/10.1142/s0219686728500473"
-    },
-    {
       "id": "title:mekanisme histerisis darurat untuk artificial potential field (apf) pada multi-robot omnidireksional",
       "report_id": "robotics_research_20261211_174005",
       "title": "MEKANISME HISTERISIS DARURAT UNTUK ARTIFICIAL POTENTIAL FIELD (APF) PADA MULTI-ROBOT OMNIDIREKSIONAL",
@@ -1524,44 +1201,6 @@
         "algorithm_design"
       ],
       "score": 7.68
-    },
-    {
-      "id": "doi:10.1109/lra.2026.3752332",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Multi-Robot Learning-Based Informative Path Planning Using Spatio-Temporal Gaussian Process Kalman Filter",
-      "url": "https://doi.org/10.1109/lra.2026.3752332",
-      "doi": "10.1109/lra.2026.3752332",
-      "doi_url": "https://doi.org/10.1109/lra.2026.3752332",
-      "summary": "Multi-robot informative path planning (IPP) for persistent target monitoring requires robots to reason about spatial uncertainty, temporal evolution, and practical sensing and communication constraints. Recent learning-based multi-robot IPP methods use Gaussian Processes (GPs) for target uncertainty, but often rely on simplified sensing models and centralized belief updates. We propose a grid-based spatio-temporal G...",
-      "abstract": "Multi-robot informative path planning (IPP) for persistent target monitoring requires robots to reason about spatial uncertainty, temporal evolution, and practical sensing and communication constraints. Recent learning-based multi-robot IPP methods use Gaussian Processes (GPs) for target uncertainty, but often rely on simplified sensing models and centralized belief updates. We propose a grid-based spatio-temporal GP–Kalman filtering framework for learning-based multi-robot IPP. Instead of maintaining one GP per target, we represent anonymous target presence as a single latent field over a discrete workspace grid. The proposed recursive update assimilates footprint-level camera measurements and supports arbitrary fields of view and range-dependent noise. A GP-derived temporal process update inflates uncertainty over time to account for moving targets. For decentralized deployment, each robot maintains its own mapper and exchanges fixed-size belief summaries rather than raw measurements. Received beliefs are fused using diagonal covariance intersection to remain conservative under unknown inter-robot correlations. We integrate the mapper with a reinforcement-learning policy for graph-based neighbor selection. In simulation, the centralized deployment improves target visitation and attains about 20% lower posterior target uncertainty than learning-based and classical auction/coverage baselines, a large share of which stems from the belief representation itself. A real-world two-UAV experiment demonstrates transfer to outdoor multi-robot search over a large field ($>7000~\\rm{m}^{2}$). Code is available athttps://github.com/caomuqing/multirobot-ipp.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.1109/lra.2026.3752332",
-      "figure_url": "",
-      "figure_alt": "Main figure for Multi-Robot Learning-Based Informative Path Planning Using Spatio-Temporal Gaussian Process Kalman Filter",
-      "authors": [
-        "Muqing Cao",
-        "Yunwoo Lee",
-        "Junbin Yuan",
-        "Lorenzo Schenk",
-        "Sebastian Scherer"
-      ],
-      "published": "2026-11-11",
-      "venue": "IEEE Robotics and Automation Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "system",
-        "theory",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.9
     },
     {
       "id": "doi:10.1007/s10846-026-02477-8",
@@ -1638,42 +1277,6 @@
         "algorithm_design"
       ],
       "score": 4.16
-    },
-    {
-      "id": "doi:10.54254/2755-2721/2026.38719",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "A Review of Path Planning Methods for Mobile Robots",
-      "url": "https://doi.org/10.54254/2755-2721/2026.38719",
-      "doi": "10.54254/2755-2721/2026.38719",
-      "doi_url": "https://doi.org/10.54254/2755-2721/2026.38719",
-      "summary": "Path planning is an indispensable core problem in the autonomous navigation of mobile robots. Whether a safe and efficient trajectory can be planned directly determines the usability of robots in scenarios such as warehousing, delivery, medical assistance and autonomous driving. Scholars at home and abroad have accumulated abundant research results on this problem. Nevertheless, existing methods have respective trad...",
-      "abstract": "Path planning is an indispensable core problem in the autonomous navigation of mobile robots. Whether a safe and efficient trajectory can be planned directly determines the usability of robots in scenarios such as warehousing, delivery, medical assistance and autonomous driving. Scholars at home and abroad have accumulated abundant research results on this problem. Nevertheless, existing methods have respective trade-offs in application scope and performance limits, and no universally recognized optimal solution has been reached so far. This paper sorts out relevant methods. These methods are divided into two categories: traditional methods and intelligent methods. The traditional category includes graph search algorithms (Dijkstra, A*, D*), artificial potential field methods and sampling-based planning algorithms (PRM, RRT, RRT*). The intelligent category covers intelligent optimization methods represented by genetic algorithms, particle swarm optimization and ant colony optimization, as well as two data-driven approaches: reinforcement learning and deep learning. The core idea, typical application scenarios and limitations of each type of method are elaborated one by one. Finally, a horizontal comparison table is provided, and the author puts forward observations on several noteworthy research directions including hybrid planning frameworks, multi-robot coordination and uncertainty modelling.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.54254/2755-2721/2026.38719",
-      "figure_url": "",
-      "figure_alt": "Main figure for A Review of Path Planning Methods for Mobile Robots",
-      "authors": [
-        "Liyuan Wang"
-      ],
-      "published": "2026-11-10",
-      "venue": "Applied and Computational Engineering",
-      "publisher": "",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "review",
-        "swarm",
-        "theory"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 4.8
     },
     {
       "id": "doi:10.3390/machines14111322",
@@ -1830,39 +1433,6 @@
       "abstract_source_url": "https://doi.org/10.3390/app162110915"
     },
     {
-      "id": "doi:10.1016/j.eswa.2026.134903",
-      "report_id": "robotics_research_20261112_203850",
-      "title": "Behavior-Driven hierarchical path planning for autonomous Multi-Robot navigation with Task-Adaptive mode switching",
-      "url": "https://doi.org/10.1016/j.eswa.2026.134903",
-      "doi": "10.1016/j.eswa.2026.134903",
-      "doi_url": "https://doi.org/10.1016/j.eswa.2026.134903",
-      "summary": "该记录由 openalex 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Behavior-Driven hierarchical path planning for autonomous Multi-Robot navigation with Task-Adaptive mode switching",
-      "authors": [
-        "Wan Qiang Xu",
-        "Zheng Liu",
-        "Shize Wang",
-        "Chun-Yi Su"
-      ],
-      "published": "2026-11-03",
-      "venue": "Expert Systems with Applications",
-      "publisher": "Elsevier BV",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.6
-    },
-    {
       "id": "doi:10.1016/j.ast.2026.113061",
       "report_id": "robotics_research_20261105_091707",
       "title": "Dynamic coverage of self-organized robotic swarm via anti-flocking mechanism",
@@ -1994,43 +1564,6 @@
       ],
       "content_types": [],
       "score": 7.4
-    },
-    {
-      "id": "doi:10.1016/j.robot.2026.105677",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "A multi-robot path planning method based on multi-scale perception and experience enhancement",
-      "url": "https://doi.org/10.1016/j.robot.2026.105677",
-      "doi": "10.1016/j.robot.2026.105677",
-      "doi_url": "https://doi.org/10.1016/j.robot.2026.105677",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for A multi-robot path planning method based on multi-scale perception and experience enhancement",
-      "authors": [
-        "Xianchang Liu",
-        "Peng Wang",
-        "Cui Ni",
-        "Chongguang Ren",
-        "Haoyuan Shan",
-        "Hongyu Li",
-        "Qingxu Han"
-      ],
-      "published": "2026-11-01",
-      "venue": "Robotics and Autonomous Systems",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "perception",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.2
     },
     {
       "id": "doi:10.1016/j.robot.2026.105664",
@@ -2198,37 +1731,6 @@
       "score": 6.9
     },
     {
-      "id": "doi:10.1109/lra.2026.3730218",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "HRI Grounding: Evidence That Operators Authorize and Correct AI Multi-Robot Plans Through a Generated Supervisory Interface",
-      "url": "https://doi.org/10.1109/lra.2026.3730218",
-      "doi": "10.1109/lra.2026.3730218",
-      "doi_url": "https://doi.org/10.1109/lra.2026.3730218",
-      "summary": "AI planners can now generate a task plan for a team of robots, yet a human operator must stay in control of what the robots do. Doing so requires an interface that makes the plan visible and each step actionable, so mistakes can be caught before they reach the robots. Today, such an interface is developed for each specific application. This letter shows that non-expert operators can supervise an AI-generated multi-r...",
-      "abstract": "AI planners can now generate a task plan for a team of robots, yet a human operator must stay in control of what the robots do. Doing so requires an interface that makes the plan visible and each step actionable, so mistakes can be caught before they reach the robots. Today, such an interface is developed for each specific application. This letter shows that non-expert operators can supervise an AI-generated multi-robot plan, authorizing sound plans and correcting faulty ones before any robot acts. The interface is generated automatically by HRI grounding, an architecture that renders any plan in a pre-defined format as one control per step, each showing in plain language what a robot will do to which target and holding the command it runs on the operator’s confirmation. Across 100 generated plans over two domains, five planner models, and two interface engines, HRI grounding produced a working interface and dispatchable ROS commands for nearly every plan, with no specific interface developed for any particular plan, domain, or planner. About one in five plans contained a semantic fault. In a study with sixteen operators, participants distinguished correct plans from faulty ones with high sensitivity and few false alarms ($d^{\\prime }\\!=\\!2.90$), and through the interface recovered 85 of the 96 missions that would otherwise have failed unsupervised. Operating a mission through the HRI grounding interface also lowered completion time, interactions, errors, and workload relative to a manual baseline. Commands dispatched by HRI grounding also drive a physical Unitree Go2 under ROS with live plan regeneration.",
-      "figure_url": "",
-      "figure_alt": "Main figure for HRI Grounding: Evidence That Operators Authorize and Correct AI Multi-Robot Plans Through a Generated Supervisory Interface",
-      "authors": [
-        "Pattaraorn Yu",
-        "Ishaan Nair",
-        "Youngbin Song",
-        "Gim Song Soh"
-      ],
-      "published": "2026-11-01",
-      "venue": "IEEE Robotics and Automation Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "swarm"
-      ],
-      "content_types": [],
-      "score": 6.5
-    },
-    {
       "id": "doi:10.1016/j.oceaneng.2026.129113",
       "report_id": "robotics_research_20261105_091707",
       "title": "The multi-USV mission management problem: Formalization and literature review",
@@ -2267,40 +1769,6 @@
         "review"
       ],
       "score": 5.9
-    },
-    {
-      "id": "doi:10.1016/j.aei.2026.105169",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "LLM-augmented progressive search for efficient multi-robot task planning",
-      "url": "https://doi.org/10.1016/j.aei.2026.105169",
-      "doi": "10.1016/j.aei.2026.105169",
-      "doi_url": "https://doi.org/10.1016/j.aei.2026.105169",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for LLM-augmented progressive search for efficient multi-robot task planning",
-      "authors": [
-        "Liming Xin",
-        "Jiale Wang",
-        "Weiran Yao",
-        "Juntong Qi",
-        "Yuehua Liu"
-      ],
-      "published": "2026-11-01",
-      "venue": "Advanced Engineering Informatics",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.6
     },
     {
       "id": "doi:10.1016/j.jfranklin.2026.109166",
@@ -2401,82 +1869,6 @@
       "score": 4.4
     },
     {
-      "id": "doi:10.1016/j.autcon.2026.107203",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "LLM-assisted quality-aware GA–multi-agent deep deterministic policy gradient framework for multi-robot collaborative scheduling in construction quality control",
-      "url": "https://doi.org/10.1016/j.autcon.2026.107203",
-      "doi": "10.1016/j.autcon.2026.107203",
-      "doi_url": "https://doi.org/10.1016/j.autcon.2026.107203",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for LLM-assisted quality-aware GA–multi-agent deep deterministic policy gradient framework for multi-robot collaborative scheduling in construction quality control",
-      "authors": [
-        "Meihao Zhu",
-        "Zhansheng Liu",
-        "Hao Zhou",
-        "Weiyi Li",
-        "Song Wang",
-        "Qingwen Zhang"
-      ],
-      "published": "2026-11-01",
-      "venue": "Automation in Construction",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.38
-    },
-    {
-      "id": "doi:10.22214/ijraset.2026.85516",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "Design and Development of an Arduino-Based Autonomous Fire Fighter Robot",
-      "url": "https://doi.org/10.22214/ijraset.2026.85516",
-      "doi": "10.22214/ijraset.2026.85516",
-      "doi_url": "https://doi.org/10.22214/ijraset.2026.85516",
-      "summary": "Fire incidents can expose people to high temperatures, smoke, and other hazards. This paper presents the design and operating principle of a compact Arduino-based fire fighter robot developed as an educational prototype for flame detection, directional movement, and water spraying. The project uses three flame sensors positioned to observe the left, front, and right directions; an Arduino UNO as the main controller;...",
-      "abstract": "Fire incidents can expose people to high temperatures, smoke, and other hazards. This paper presents the design and operating principle of a compact Arduino-based fire fighter robot developed as an educational prototype for flame detection, directional movement, and water spraying. The project uses three flame sensors positioned to observe the left, front, and right directions; an Arduino UNO as the main controller; an L298 motor driver; four BO geared DC motors; a servo-operated nozzle; and a small water pump supplied from an onboard tank. Sensor readings are processed by the controller to select a movement response. When a flame is detected, the robot stops or turns according to the programmed thresholds, positions the nozzle, and activates the pump. Related work has examined Arduino-based firefighting robots, multi-robot assistance, and sensor-fusionbased fire detection [1], [7]–[9], [11]. The controller and motor-driver choices are supported by the relevant hardware documentation [2], [3], while the sensor-reading method uses Arduino’s analog input functionality [12]. No quantitative experimental results were provided; therefore, detection range, response time, extinguishing time, success rate, and battery endurance are not claimed. The robot is an educational demonstrator, not a certified firefighting appliance, and must not be used on structural, electrical, chemical, or spreading fires.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Design and Development of an Arduino-Based Autonomous Fire Fighter Robot",
-      "authors": [
-        "Aakriti Kumari",
-        "Vishnupriya Kumari",
-        "Chhoti Kumari",
-        "Mansha Kumari",
-        "Er. Shwetabh",
-        "Ankita Sinha",
-        "Arpita Kumari ,"
-      ],
-      "published": "2026-10-31",
-      "venue": "International Journal for Research in Applied Science and Engineering Technology",
-      "publisher": "International Journal for Research in Applied Science and Engineering Technology",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "structure",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "structure_design",
-        "algorithm_design"
-      ],
-      "score": 8.48
-    },
-    {
       "id": "doi:10.7840/kics.2026.51.10.1899",
       "report_id": "robotics_research_20261105_091707",
       "title": "Multi-Robot Task Allocation under Shared Resource Congestion: A Game-Theoretic Approach",
@@ -2541,38 +1933,6 @@
         "algorithm_design"
       ],
       "score": 5.58
-    },
-    {
-      "id": "doi:10.1007/s12065-026-01282-4",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "SPARC: spatial policy-conditioned actor-critic for multi-robot path planning under partial observability",
-      "url": "https://doi.org/10.1007/s12065-026-01282-4",
-      "doi": "10.1007/s12065-026-01282-4",
-      "doi_url": "https://doi.org/10.1007/s12065-026-01282-4",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for SPARC: spatial policy-conditioned actor-critic for multi-robot path planning under partial observability",
-      "authors": [
-        "Lianqun Zhang",
-        "Jingwei Zhao",
-        "Chunxiu Xiao"
-      ],
-      "published": "2026-10-28",
-      "venue": "Evolutionary Intelligence",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.6
     },
     {
       "id": "doi:10.1080/00207721.2026.2740741",
@@ -2680,40 +2040,6 @@
       "score": 6.2
     },
     {
-      "id": "doi:10.3390/agriculture16212330",
-      "report_id": "robotics_research_20261028_144850",
-      "title": "Improved DWA-Based Local Path Planning for Multi-Robot Navigation",
-      "url": "https://doi.org/10.3390/agriculture16212330",
-      "doi": "10.3390/agriculture16212330",
-      "doi_url": "https://doi.org/10.3390/agriculture16212330",
-      "summary": "The Dynamic Window Approach (DWA) evaluates candidate motions for local robot navigation. This paper presents an Improved Dynamic Window Approach (IDWA) with two changes to trajectory evaluation. First, a distance threshold selects a near-term reference state on each predicted trajectory for heading evaluation. Second, an additional distance score combines the distance from the predicted endpoint to the local target...",
-      "abstract": "The Dynamic Window Approach (DWA) evaluates candidate motions for local robot navigation. This paper presents an Improved Dynamic Window Approach (IDWA) with two changes to trajectory evaluation. First, a distance threshold selects a near-term reference state on each predicted trajectory for heading evaluation. Second, an additional distance score combines the distance from the predicted endpoint to the local target with the minimum distance from the predicted trajectory to the obstacle-point set. A* provides global path guidance, while IDWA evaluates local candidate motions. Simulation comparisons report the trajectories, simulated navigation times, velocity responses, and smoothness of the complete IDWA configuration in the tested scenarios. Gazebo and indoor physical experiments also illustrate the operation of a multi-robot navigation system in obstacle-containing environments.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Improved DWA-Based Local Path Planning for Multi-Robot Navigation",
-      "authors": [
-        "Jiahao Zhu",
-        "Yuankang Wang",
-        "Kai Liao",
-        "Haifei Chen"
-      ],
-      "published": "2026-10-25",
-      "venue": "Agriculture",
-      "publisher": "MDPI AG",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.0
-    },
-    {
       "id": "doi:10.3390/electronics15214909",
       "report_id": "robotics_research_20261028_144850",
       "title": "Swarm Robotics, Swarm Intelligence and Machine Learning: A Classification Framework and Review of Hybrid Swarm Architectures",
@@ -2752,39 +2078,6 @@
         "review"
       ],
       "score": 4.9
-    },
-    {
-      "id": "doi:10.4018/ijismd.426031",
-      "report_id": "robotics_research_20261028_144850",
-      "title": "Multi-Robot Path Planning Based on an Improved Bag Spider Algorithm",
-      "url": "https://doi.org/10.4018/ijismd.426031",
-      "doi": "10.4018/ijismd.426031",
-      "doi_url": "https://doi.org/10.4018/ijismd.426031",
-      "summary": "Multi-robot path planning is a complex, multi-constraint optimization problem where multiple robots must reach their targets while avoiding obstacles and each other. Metaheuristic planners are appealing for these challenges because they can explore large continuous spaces without relying on an explicit cost landscape model. However, they often face issues like premature convergence and unstable collision handling in...",
-      "abstract": "Multi-robot path planning is a complex, multi-constraint optimization problem where multiple robots must reach their targets while avoiding obstacles and each other. Metaheuristic planners are appealing for these challenges because they can explore large continuous spaces without relying on an explicit cost landscape model. However, they often face issues like premature convergence and unstable collision handling in cluttered environments. In this paper, the authors introduced an improved bag spider algorithm for coordinated robot path planning. Two complementary mechanisms are proposed: (a) an adaptive exploration–exploitation schedule that adjusts based on iteration progress and population diversity and (b) an obstacle-aware repair operator that locally bypasses infeasible segments and smooths the resulting paths. Three variants are tested—adaptive, enhanced obstacle avoidance, and a combined version—and compared with the original bag spider algorithm and particle swarm optimization in a 2D environment with five robots and multiple circular obstacles.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Multi-Robot Path Planning Based on an Improved Bag Spider Algorithm",
-      "authors": [
-        "Zhipeng Zhang",
-        "Gao Xu"
-      ],
-      "published": "2026-10-23",
-      "venue": "International Journal of Information System Modeling and Design",
-      "publisher": "IGI Global Scientific Publishing",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "structure",
-        "swarm",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.68
     },
     {
       "id": "doi:10.26418/elkha.v18i2.98723",
@@ -2910,42 +2203,6 @@
       "score": 9.66
     },
     {
-      "id": "doi:10.1002/rob.70365",
-      "report_id": "robotics_research_20261028_144850",
-      "title": "A Modular Vision‐Based Robot for Efficient Noninvasive Inspection of External Pipeline Surfaces",
-      "url": "https://doi.org/10.1002/rob.70365",
-      "doi": "10.1002/rob.70365",
-      "doi_url": "https://doi.org/10.1002/rob.70365",
-      "summary": "ABSTRACT This paper presents a prototype of a modular autonomous robot aiming for the rapid inspection of steel pipelines, with a focus on detecting surface cracks. The robot incorporates a novel detachable mechanism, enabling full‐coverage inspection without requiring the robot to rotate completely around the pipe. This design not only simplifies attachment and detachment but also enhances operational flexibility....",
-      "abstract": "ABSTRACT This paper presents a prototype of a modular autonomous robot aiming for the rapid inspection of steel pipelines, with a focus on detecting surface cracks. The robot incorporates a novel detachable mechanism, enabling full‐coverage inspection without requiring the robot to rotate completely around the pipe. This design not only simplifies attachment and detachment but also enhances operational flexibility. A 360° rotating scanner, integrated with a vision system featuring on‐device artificial intelligence inference, enables real‐time crack detection while maintaining consistent velocity. An automated crawler system ensures smooth linear movement along the pipeline, keeping a uniform distance from the surface. Additionally, a suspension system enables the wheels to adapt to irregularities of up to 25 mm, ensuring reliable performance on uneven surfaces. Experimental results showcased the robot's capabilities, achieving a 96.67% crack detection accuracy through on‐device inferencing and an enhanced 99.3% accuracy during post‐processing. However, certain limitations were observed, attributed to constraints within the microcontroller. Motion analysis confirmed that the scanner exhibited consistent motion during testing, completing 42 circumferential rotations along a 5‐m pipeline in an average time of 72.45 s, and completed a complete inspection of the pipeline in 50.43 min. While the modular robot was specifically designed and evaluated for straight pipelines with end couplings and was not intended to navigate couplings or bent sections, the system demonstrated stable and accurate performance during laboratory trials. This design enables stable external inspection without requiring the robot to rotate along the pipeline, ensuring rapid and reliable inspection.",
-      "figure_url": "",
-      "figure_alt": "Main figure for A Modular Vision‐Based Robot for Efficient Noninvasive Inspection of External Pipeline Surfaces",
-      "authors": [
-        "Steve James",
-        "R. Ambigai"
-      ],
-      "published": "2026-10-21",
-      "venue": "Journal of Field Robotics",
-      "publisher": "Wiley",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "perception",
-        "reconfiguration",
-        "structure",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "structure_design"
-      ],
-      "score": 8.48
-    },
-    {
       "id": "doi:10.1007/s10999-026-09998-y",
       "report_id": "robotics_research_20261028_144850",
       "title": "Pneumatic modulation of stability and stiffness for a modular robotic skeleton",
@@ -2984,44 +2241,6 @@
       "score": 4.5
     },
     {
-      "id": "doi:10.3390/met16101159",
-      "report_id": "robotics_research_20261028_144850",
-      "title": "Task Allocation for Gantry-Type Multi-Robot Systems with Heterogeneous Welding Tasks",
-      "url": "https://doi.org/10.3390/met16101159",
-      "doi": "10.3390/met16101159",
-      "doi_url": "https://doi.org/10.3390/met16101159",
-      "summary": "To address the task allocation problem of a gantry-type dual-arm welding robotic system subject to heavy and diverse welding workloads as well as limited operating span, a Dynamic Small-World Genetic Algorithm (DSWGA) for multi-objective optimization is proposed to obtain optimal welding task allocation. To meet the operational requirements of workload balancing and high-efficiency welding for ship multi-subassembly...",
-      "abstract": "To address the task allocation problem of a gantry-type dual-arm welding robotic system subject to heavy and diverse welding workloads as well as limited operating span, a Dynamic Small-World Genetic Algorithm (DSWGA) for multi-objective optimization is proposed to obtain optimal welding task allocation. To meet the operational requirements of workload balancing and high-efficiency welding for ship multi-subassembly components, a multi-objective optimization model is established to minimize the system makespan and the load imbalance rate, and the small-world genetic algorithm is adopted to solve this model. To tackle the drawback of fixed parameters in the small-world network, a dynamic network parameter adjustment mechanism is developed. By dynamically tuning the connectivity among individuals in the population, the scope of information exchange is adjusted throughout the optimization process to enhance the global search capability of the algorithm. To overcome the limitation of fixed crossover and mutation probabilities in conventional genetic operations, adaptive crossover and mutation strategies are designed based on the structural differences between parents and the structural similarity between offspring and non-dominated solutions, which improves the search efficiency and solution-set quality. Test results for each improvement strategy demonstrate that the three strategies show potential complementary effects, and their combination yields better overall performance in terms of the mean values of HV, GD, and Spread, with a statistically significant advantage in HV. Task allocation experiments are conducted in three typical welding scenarios with different task scales and constraint characteristics. The results indicate that DSWGA achieves competitive overall performance in convergence, solution set quality, and distribution uniformity compared with NSGA-II, SPEA2, and MOPSO. In the more complex test scenario, the makespan of the selected compromise solution obtained by DSWGA is reduced by approximately 1.03%, 3.72%, and 2.68% compared with NSGA-II, SPEA2, and MOPSO, respectively, while the robot load balancing rate reaches 99.7%.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Task Allocation for Gantry-Type Multi-Robot Systems with Heterogeneous Welding Tasks",
-      "authors": [
-        "Yu Lu",
-        "Lijia Tao",
-        "Tao Ma",
-        "Zhenhua Zhang",
-        "Mingxin Yuan"
-      ],
-      "published": "2026-10-21",
-      "venue": "Metals",
-      "publisher": "MDPI AG",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "structure",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.38
-    },
-    {
       "id": "doi:10.3390/app162010393",
       "report_id": "robotics_research_20261023_011616",
       "title": "Execution-Aware Dynamic-Priority Scheduling for Functionally Heterogeneous Multi-Robot Disaster Response",
@@ -3052,39 +2271,6 @@
         "algorithm_design"
       ],
       "score": 8.2
-    },
-    {
-      "id": "doi:10.1038/s41598-026-75507-y",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Hierarchical reinforcement learning with model predictive elevator control for risk-sensitive multi-robot transport scheduling in hospitals",
-      "url": "https://doi.org/10.1038/s41598-026-75507-y",
-      "doi": "10.1038/s41598-026-75507-y",
-      "doi_url": "https://doi.org/10.1038/s41598-026-75507-y",
-      "summary": "Hospitals increasingly deploy autonomous mobile robots (AMRs) to move specimens and medicines between wards and laboratories. These fleets must meet clinical deadlines that differ across request classes, which couples two decisions: which request each robot serves, and the order of its stops. Intra-hospital transport is formulated here as a multi-objective Markov game and solved with hierarchical multi-agent reinfor...",
-      "abstract": "Hospitals increasingly deploy autonomous mobile robots (AMRs) to move specimens and medicines between wards and laboratories. These fleets must meet clinical deadlines that differ across request classes, which couples two decisions: which request each robot serves, and the order of its stops. Intra-hospital transport is formulated here as a multi-objective Markov game and solved with hierarchical multi-agent reinforcement learning for transport (HMART). A shared graph-attention encoder feeds a sequential assignment decoder and a route-improvement decoder, a conditional value-at-risk constraint bounds the tail of class-weighted tardiness, and a model predictive control layer coordinates the capacitated elevators. Two instantiations are evaluated: HMART-H, whose decoders are engineered, and HMART-RL, whose assignment decoder is a trained attention network. In a discrete-event simulator of a four-floor hospital with three elevators, at heavy load with twelve robots over twenty paired seeds, HMART-H lowers mean total weighted tardiness from 2359 ± 214 to 29 ± 6 against the strongest dispatching rule, mean work-in-process from 80.1 ± 6.4 to 14.3 ± 1.9, and the ninety-fifth percentile tardiness tail by more than an order of magnitude, while raising the STAT on-time rate from 0.925 ± 0.011 to 0.969 ± 0.007; all differences are significant under Holm-corrected Wilcoxon signed-rank tests. HMART-RL reaches 40 ± 8 and transfers across fleet sizes and building configurations without retraining. These gains are obtained in simulation and require confirmation in a live building.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Hierarchical reinforcement learning with model predictive elevator control for risk-sensitive multi-robot transport scheduling in hospitals",
-      "authors": [
-        "Kazi Md. Tanvir Anzum",
-        "Asef Shahriar"
-      ],
-      "published": "2026-10-20",
-      "venue": "Scientific Reports",
-      "publisher": "Nature Portfolio",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 5.28
     },
     {
       "id": "doi:10.3390/app162010295",
@@ -3242,42 +2428,6 @@
         "algorithm_design"
       ],
       "score": 8.48
-    },
-    {
-      "id": "doi:10.1186/s40648-026-00357-2",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Task-priority-aware MPPI control for human–multi-robot collaborative assembly",
-      "url": "https://doi.org/10.1186/s40648-026-00357-2",
-      "doi": "10.1186/s40648-026-00357-2",
-      "doi_url": "https://doi.org/10.1186/s40648-026-00357-2",
-      "summary": "We propose a task-priority-aware motion-control method that links task progress to online modification of model predictive path integral (MPPI) control parameters. Human–robot collaborative assembly with multiple robotic arms requires both task-level coordination and reactive motion generation in a shared workspace. A task planner can determine which robot should proceed first, whereas a motion controller must conti...",
-      "abstract": "We propose a task-priority-aware motion-control method that links task progress to online modification of model predictive path integral (MPPI) control parameters. Human–robot collaborative assembly with multiple robotic arms requires both task-level coordination and reactive motion generation in a shared workspace. A task planner can determine which robot should proceed first, whereas a motion controller must continuously respond to the positions of the human and the other robot. However, if these functions are designed independently, fixed avoidance settings can cause symmetric yielding, deadlock, or unnecessary suspension of robot motion in spatially conflicting tasks. Therefore, we propose a method in which a task-management layer determines the current priority relation between two robotic arms and updates selected goal-tracking and collision-related cost weights, together with the scales of the robot collision models used by the local MPPI controllers. This mechanism creates task-dependent asymmetric yielding while retaining reactive avoidance of the operator and the other robot. The method does not jointly optimize the trajectories of all controllers; instead, each robot computes its motion locally under task-level priority coordination. The proposed method was implemented in a collaborative assembly-support system involving one operator and two robotic arms. The experiments demonstrate inter-robot conflict resolution, avoidance of an unexpected human approach, and concurrent task execution during human-guided positioning of a heavy object. In the demonstrated task, the mean completion time was 203.7 s under the proposed control condition and 255.4 s under manual sequential control, corresponding to a 20.2% reduction for this specific experimental workflow. Finally, we discuss the practical implementation requirements, current limitations, and scope of applicability of the proposed framework. The current method relies on predefined task sequences, event-based sequence detection, and task-specific parameter design.",
-      "figure_url": "./assets/papers/35ea5fd9097ec121b9e8.png",
-      "figure_alt": "Fig. 1",
-      "authors": [
-        "Satoshi Nakamura"
-      ],
-      "published": "2026-10-10",
-      "venue": "ROBOMECH Journal",
-      "publisher": "Springer Nature",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "structure",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 5.78,
-      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40648-026-00357-2/MediaObjects/40648_2026_357_Fig1_HTML.png",
-      "figure_page_url": "https://link.springer.com/article/10.1186/s40648-026-00357-2"
     },
     {
       "id": "doi:10.1016/j.jss.2026.113113",
@@ -3611,41 +2761,6 @@
       "score": 7.2
     },
     {
-      "id": "doi:10.1109/lra.2026.3730349",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "DS-MRNav: Distributed Multi-Robot Navigation With Static Obstacles via a Decoupled-State Dual-Stream Framework",
-      "url": "https://doi.org/10.1109/lra.2026.3730349",
-      "doi": "10.1109/lra.2026.3730349",
-      "doi_url": "https://doi.org/10.1109/lra.2026.3730349",
-      "summary": "Multi-robot cooperative navigation is important in various applications, such as warehouse automation and large-scale manufacturing. However, the coupling between dynamic interactions and static environmental constraints often causes deadlock and loss of efficiency in decentralized multi-robot navigation. To address this issue, this letter proposes a decoupled-state dual-stream framework for distributed multi-robot...",
-      "abstract": "Multi-robot cooperative navigation is important in various applications, such as warehouse automation and large-scale manufacturing. However, the coupling between dynamic interactions and static environmental constraints often causes deadlock and loss of efficiency in decentralized multi-robot navigation. To address this issue, this letter proposes a decoupled-state dual-stream framework for distributed multi-robot navigation in static-obstacle environments (DS-MRNav). Different from existing methods that mix heterogeneous observations directly, the proposed approach decouples dynamic interaction constraints and static obstacle constraints at the state level, and adopts a dual-stream architecture to process these two types of local perception. The dynamic and static streams are each fused with the ego-state, and the resulting features are further fused to generate cooperative actions, while the policy is trained via curriculum learning and a safety-aware hybrid reward. In simulation, DS-MRNav shows strong robot-density scalability: in the empty-scenario scalability test, it generalizes to 20 robots and achieves a 99% episode success rate. On static-obstacle maps, it maintains high robot-level success and low timeout rates on both in-distribution and unseen maps. Ablation studies validate the contributions of the decoupled architecture, ORCA half-plane representation, safety-aware reward terms, and frozen pretrained static encoder. Real-robot experiments further show stable cooperative avoidance and obstacle circumnavigation without additional fine-tuning, indicating the promising sim-to-real transferability of the proposed approach.",
-      "figure_url": "",
-      "figure_alt": "Main figure for DS-MRNav: Distributed Multi-Robot Navigation With Static Obstacles via a Decoupled-State Dual-Stream Framework",
-      "authors": [
-        "Hengyi Liu",
-        "Runhua Wang",
-        "Yichen Li",
-        "Xuebo Zhang",
-        "Yaonan Wang"
-      ],
-      "published": "2026-10-01",
-      "venue": "IEEE Robotics and Automation Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.2
-    },
-    {
       "id": "doi:10.1016/j.rcim.2026.103308",
       "report_id": "robotics_research_20261023_011616",
       "title": "Dynamic reconfiguration in multi-robot agent systems using embedded language models",
@@ -3744,144 +2859,6 @@
       "score": 6.8
     },
     {
-      "id": "doi:10.1016/j.rcim.2026.103301",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "An efficient occlusion-aware visibility assurance method for multi-robot vision-integrated manufacturing",
-      "url": "https://doi.org/10.1016/j.rcim.2026.103301",
-      "doi": "10.1016/j.rcim.2026.103301",
-      "doi_url": "https://doi.org/10.1016/j.rcim.2026.103301",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for An efficient occlusion-aware visibility assurance method for multi-robot vision-integrated manufacturing",
-      "authors": [
-        "Donglai Zhu",
-        "Danfeng Sun",
-        "Junjie Hu",
-        "Zeyun Xiao",
-        "Yi Yan",
-        "Huifeng Wu"
-      ],
-      "published": "2026-10-01",
-      "venue": "Robotics and Computer-Integrated Manufacturing",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "perception",
-        "swarm"
-      ],
-      "content_types": [],
-      "score": 6.8
-    },
-    {
-      "id": "doi:10.1109/lra.2026.3723332",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "An LLM Based Framework for Automated MILP Modeling in Dynamic Multi-Robot Task Scheduling",
-      "url": "https://doi.org/10.1109/lra.2026.3723332",
-      "doi": "10.1109/lra.2026.3723332",
-      "doi_url": "https://doi.org/10.1109/lra.2026.3723332",
-      "summary": "Coordinating a team of robots in aircraft skin fabrication requires allocating and sequencing tightly coupled subtasks under spatio-temporal constraints, while the fleet must react to runtime disturbances such as robot failures and urgent task arrivals. Mixed-Integer Linear Programming (MILP) yields provably optimal coordination, but a disturbance often introduces new constraint logic rather than a mere parameter ch...",
-      "abstract": "Coordinating a team of robots in aircraft skin fabrication requires allocating and sequencing tightly coupled subtasks under spatio-temporal constraints, while the fleet must react to runtime disturbances such as robot failures and urgent task arrivals. Mixed-Integer Linear Programming (MILP) yields provably optimal coordination, but a disturbance often introduces new constraint logic rather than a mere parameter change, leaving the existing formulation structurally inadequate and requiring expert-led reformulation to accommodate the new logic. This letter proposes a Large Language Model (LLM)-based framework that automates the path from natural-language scheduling requirements to MILP formulation, executable solver code, and event-driven rescheduling, so that the optimization model can be restructured online without expert intervention. Two compact LLMs are specialized for complementary roles: a modeling LLM, empowered via knowledge augmentation, supervised fine-tuning on industrial constraint descriptions, and direct preference optimization on self-generated negatives; and a code LLM, trained via sandbox-validated knowledge distillation. On ten industrial constraint classes, the 8B modeling LLM reaches 100% constraint-level accuracy, exceeding cloud-scale general-purpose LLMs equipped with retrieval over the same knowledge base, while the 8B code LLM attains 86% under fully on-premises deployment. When a disturbance occurs, an event-triggered mechanism regenerates only the affected constraints. A case study on multi-robot scheduling for aircraft skin fabrication shows that the framework matches the schedule quality of baselines while shifting adaptation cost from offline expert labour to a bounded online inference budget.",
-      "figure_url": "",
-      "figure_alt": "Main figure for An LLM Based Framework for Automated MILP Modeling in Dynamic Multi-Robot Task Scheduling",
-      "authors": [
-        "Zhendong Chen",
-        "Mingming Peng",
-        "Hao Zhang",
-        "Jin Huang",
-        "Xinyu Li",
-        "Liang Gao"
-      ],
-      "published": "2026-10-01",
-      "venue": "IEEE Robotics and Automation Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "swarm",
-        "theory"
-      ],
-      "content_types": [],
-      "score": 6.8
-    },
-    {
-      "id": "doi:10.38124/ijisrt/26sep1187",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Hierarchical Reinforcement Learning for Multi-Robot Task Allocation and Path Planning in Digital Twin Enabled Smart Warehouses",
-      "url": "https://doi.org/10.38124/ijisrt/26sep1187",
-      "doi": "10.38124/ijisrt/26sep1187",
-      "doi_url": "https://doi.org/10.38124/ijisrt/26sep1187",
-      "summary": "As more companies embrace the use of autonomous mobile robots to organize their smart warehouses, one of the major issues facing them is the coordination of these fleets under very restrictive throughputs. Task allocation and path planning go hand in hand: if tasks are assigned without considering congestion, then each task can result in a conflict or a deadlock. Conversely, if path planning takes place totally reac...",
-      "abstract": "As more companies embrace the use of autonomous mobile robots to organize their smart warehouses, one of the major issues facing them is the coordination of these fleets under very restrictive throughputs. Task allocation and path planning go hand in hand: if tasks are assigned without considering congestion, then each task can result in a conflict or a deadlock. Conversely, if path planning takes place totally reactively, then the total travel effort and energy lead to wasteful results. This research introduces TwinSync-HRL, a framework that involves the coupling of reinforcement learning for task allocation in multi-robot settings with classical search-based path planning. The allocation is based on a learned Q-learning policy to manage the assignment of pickup-and-delivery tasks to robots while the actual path planning takes place using A* with space-time reservation. TwinSync uses a digital twin of the overall warehouse in order to facilitate synchronization and to quantify the conditions under which this synchronization takes place. The results show that the learned Q-learning allocator is superior to both the greedy and auction-based methods in the sense that it clears all 20 tasks per episode without conflict and at the lowest possible distance (483 ± 5.3 cells traveled). However, it does have a slower rate of task clearing (under mean conditions of 100.6 ± 6.5 steps as compared to 84.4 to 86.5 for the other two methods). When the total synchronization latency time increases from 0 to 15 steps, the number of replans per episode goes from 17.4 to 37.9 and the total conflicts in execution triples.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Hierarchical Reinforcement Learning for Multi-Robot Task Allocation and Path Planning in Digital Twin Enabled Smart Warehouses",
-      "authors": [
-        "Mohanad Ibrahim Elassadi"
-      ],
-      "published": "2026-09-30",
-      "venue": "International Journal of Innovative Science and Research Technology",
-      "publisher": "International Journal of Innovative Science and Research Technology",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.5
-    },
-    {
-      "id": "doi:10.55662/jair.2026.6204",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Autonomous Robot Networks for Infrastructure Inspection: A Literature-informed Conceptual Framework for Predictive Monitoring, Asset-specific Adaptation, and Safety Assurance",
-      "url": "https://doi.org/10.55662/jair.2026.6204",
-      "doi": "10.55662/jair.2026.6204",
-      "doi_url": "https://doi.org/10.55662/jair.2026.6204",
-      "summary": "Aging infrastructure systems, including bridges, roads, tunnels, pipelines, substations, and utility corridors, present growing inspection and maintenance challenges for public agencies and asset owners, particularly under conditions of deferred maintenance, aging assets, and constrained renewal budgets (American Society of Civil Engineers, 2021; World Bank, 2020). Conventional inspection workflows rely heavily on m...",
-      "abstract": "Aging infrastructure systems, including bridges, roads, tunnels, pipelines, substations, and utility corridors, present growing inspection and maintenance challenges for public agencies and asset owners, particularly under conditions of deferred maintenance, aging assets, and constrained renewal budgets (American Society of Civil Engineers, 2021; World Bank, 2020). Conventional inspection workflows rely heavily on manual fieldwork, periodic surveys, and fragmented reporting practices, which can limit inspection frequency, increase operational exposure, and reduce consistency across distributed asset portfolios (Federal Highway Administration, 2022; ISO 55000, 2014; ISO 55001, 2014). Although robotics, sensing, computer vision, digital twins, and predictive analytics have advanced substantially, research in these areas remains fragmented across platforms, sensing modalities, and asset domains (Koch et al., 2015; Spencer et al., 2019; Jiang et al., 2021; Opoku et al., 2021).This paper presents a literature-informed conceptual framework for an autonomous multi-robot inspection network intended to support predictive monitoring and maintenance prioritization. The framework was developed through a structured conceptual synthesis of prior research spanning multiple infrastructure and technical domains. It distinguishes invariant cross-domain architectural components from asset-specific adaptation requirements for bridges, roads, tunnels, pipelines, substations, and utility corridors. The proposed architecture integrates heterogeneous robotic agents, multimodal sensing, coordinated mission planning, defect detection, condition estimation, confidence-aware digital twin updating, maintenance prioritization, explainable reporting, and safety assurance within a unified decision-support structure (Gerkey & Mataric, 2004; Parker, 2008; Hall & Llinas, 1997; Khaleghi et al., 2013; Sacks et al., 2020; Jiang et al., 2021; Jardine et al., 2006; Doshi-Velez & Kim, 2017; NIST, 2023). This integration is literature-informed at the level of recurring functional requirements reported across robotics, multisensor fusion, digital twin, predictive maintenance, and trustworthy-AI research, while the specific cross-domain architectural composition presented here is proposed by the authors as a conceptual synthesis.The paper makes five contributions. First, it presents a structured framework-development approach that uses prior literature to identify recurring operational and technical requirements relevant to autonomous infrastructure inspection. Second, it defines a layered architecture that separates common system functions from asset-specific sensing, mobility, defect classification, safety, and maintenance adaptations. Third, it formalizes the system model by specifying variables, normalization logic, weighting structures, thresholds, and uncertainty pathways relevant to maintenance-priority outputs. The need to distinguish defect detection, condition estimation, prognosis, uncertainty handling, and maintenance prioritization is supported by prior condition-monitoring and predictive-maintenance literature, whereas the particular variables, weighting logic, aggregation equations, and threshold structures are author-proposed for conceptual operationalization in this framework. These variables and formal decision structures are proposed by the authors as a conceptual operationalization informed by prior literature rather than adopted directly from a single source. Fourth, it introduces a safety-assurance structure addressing hazards, fail-safe states, communication loss, geofencing, collision avoidance, hardware and battery faults, human takeover, change control, and incident reporting, drawing on prior work on human oversight, trustworthy AI, cyber-physical risk, and governance while proposing an integrated inspection-specific control structure for this domain (Parasuraman et al., 2000; Sheridan, 2016; Endsley, 2017; European Commission High-Level Expert Group on Artificial Intelligence, 2019; Humayed et al., 2017; NIST, 2023; NIST, 2024). Prior literature supports the need for human oversight, bounded autonomy, traceability, and risk-governed deployment, while the inspection-specific integration of these controls into a unified governance structure is proposed by the authors. Fifth, it outlines a prospective validation strategy with explicit hypotheses, baseline comparisons, external-site expectations, stress testing, and failure-case reporting.This study is conceptual and design-oriented; it does not present field-validated performance results or claim empirical superiority over existing inspection workflows. Instead, it offers an integrated foundation for future prototyping, pilot deployment, and comparative evaluation of autonomous multi-robot inspection systems in infrastructure management.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Autonomous Robot Networks for Infrastructure Inspection: A Literature-informed Conceptual Framework for Predictive Monitoring, Asset-specific Adaptation, and Safety Assurance",
-      "authors": [
-        "Kiran Kumar Banisetti",
-        "Padma Banisetti",
-        "Raghavendra Maganti"
-      ],
-      "published": "2026-09-29",
-      "venue": "Journal of Artificial Intelligence & Research",
-      "publisher": "",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "review",
-        "algorithm",
-        "control",
-        "structure",
-        "system",
-        "theory",
-        "swarm",
-        "perception"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 7.36
-    },
-    {
       "id": "doi:10.1016/j.robot.2026.105770",
       "report_id": "robotics_research_20261023_011616",
       "title": "Multi-3 adaptive coordination of robots",
@@ -3956,79 +2933,6 @@
         "algorithm_design"
       ],
       "score": 8.86
-    },
-    {
-      "id": "doi:10.1038/s41467-026-77681-z",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Emergent memory in cell-like active systems",
-      "url": "https://doi.org/10.1038/s41467-026-77681-z",
-      "doi": "10.1038/s41467-026-77681-z",
-      "doi_url": "https://doi.org/10.1038/s41467-026-77681-z",
-      "summary": "Active systems across scales, ranging from molecular machines to human crowds, are usually modeled as assemblies of self-propelled particles driven by internally generated forces. However, these models often assume memoryless dynamics. Here, guided by the example of living cells, which have recently been shown to display multi-timescale memory effects, we introduce a minimal theoretical framework that incorporates i...",
-      "abstract": "Active systems across scales, ranging from molecular machines to human crowds, are usually modeled as assemblies of self-propelled particles driven by internally generated forces. However, these models often assume memoryless dynamics. Here, guided by the example of living cells, which have recently been shown to display multi-timescale memory effects, we introduce a minimal theoretical framework that incorporates internal state dynamics and environmental sensing into overdamped active particle models of cell migration. We show that when the self-propulsion depends on internal variables with their own complex dynamics–modulated by local environmental cues– environmental memory spontaneously emerges and gives rise to new classes of behaviours. These include memory-induced responses, adaptable localization in complex landscapes, suppression of motility-induced phase separation, and enhanced jamming transitions. Our results demonstrate how minimal information processing capabilities, intrinsic to nonequilibrium agents with internal states like living cells, can profoundly influence both individual and collective behaviours. This framework bridges cell-scale activity and large-scale intelligent motion in cell assemblies, and opens the way to the quantitative analysis and design of systems ranging from synthetic colloids to biological collectives and robotic swarms. Living cells can exhibit complex, multi-timescale memory effects influencing their motility and responses to environmental cues. Here, the authors introduce a minimal theoretical framework demonstrating that when active particles, modeled after cells, incorporate internal state dynamics and environmental sensing, emergent environmental memory spontaneously arises.",
-      "figure_url": "./assets/papers/2e9edbd2daeeca52b305.png",
-      "figure_alt": "Fig. 3: Localization of memory particles in complex environments.",
-      "authors": [
-        "Marc Besse",
-        "Raphaël Voituriez"
-      ],
-      "published": "2026-09-25",
-      "venue": "Nature Communications",
-      "publisher": "Nature Portfolio",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "system",
-        "theory",
-        "swarm",
-        "perception"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.4,
-      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-77681-z/MediaObjects/41467_2026_77681_Fig3_HTML.png",
-      "figure_page_url": "https://www.nature.com/articles/s41467-026-77681-z?error=cookies_not_supported&code=d6b964c1-56c4-424f-93dc-37c3ae991dc3"
-    },
-    {
-      "id": "doi:10.1186/s43067-026-00407-0",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Dynamic federated multi-agent planning under partial observability and network instability for real-time edge applications",
-      "url": "https://doi.org/10.1186/s43067-026-00407-0",
-      "doi": "10.1186/s43067-026-00407-0",
-      "doi_url": "https://doi.org/10.1186/s43067-026-00407-0",
-      "summary": "Abstract In recent years, the proliferation of autonomous systems at the edge—including robotic swarms, autonomous vehicles, and intelligent sensor networks—has highlighted the urgent need for resilient multi-agent planning under uncertain, decentralized conditions. Traditional multi-agent planning architectures typically assume stable communication links and complete observability, conditions that are rarely met in...",
-      "abstract": "Abstract In recent years, the proliferation of autonomous systems at the edge—including robotic swarms, autonomous vehicles, and intelligent sensor networks—has highlighted the urgent need for resilient multi-agent planning under uncertain, decentralized conditions. Traditional multi-agent planning architectures typically assume stable communication links and complete observability, conditions that are rarely met in real-world deployments marked by dynamic network topologies, delayed information exchange, and partial observability. This paper introduces Dynamic Federated Multi-Agent Planning (DFMAP), a novel framework that integrates federated reinforcement learning (FRL) with partially observable Markov decision processes (POMDPs) for real-time decision-making in volatile edge environments. The proposed architecture enables agents to learn locally, share model updates without centralized coordination, and collaboratively build global planning policies even under intermittent connectivity. A probabilistic graph-based model tracks dynamic communication topology shifts, while an asynchronous aggregation strategy with staleness correction ensures robustness to network instability. Experiments conducted in both simulated and semi-realistic edge environments—covering decentralized robotic navigation and collaborative search—demonstrate DFMAP’s consistent superiority over centralized and naively decentralized baselines. Specifically, DFMAP achieves a task success rate of 92.5%, a cumulative reward of 121.8 ± 5.4 by training round 100, and a per-round communication overhead of only 15.2 MB, representing more than a 66% reduction relative to the centralized baseline. Under severe communication stress with 50% link dropout, reward degradation is held to just 11.0%, substantially below the 22.4% and 30.0% observed for competing methods.",
-      "figure_url": "./assets/papers/5872611e45e1b71bb0b4.png",
-      "figure_alt": "Fig. 1",
-      "authors": [
-        "Milad Rahmati",
-        "Nima Rahmati"
-      ],
-      "published": "2026-09-24",
-      "venue": "Journal of Electrical Systems and Information Technology",
-      "publisher": "Springer Science+Business Media",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "system",
-        "theory",
-        "swarm"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 6.08,
-      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs43067-026-00407-0/MediaObjects/43067_2026_407_Fig1_HTML.png",
-      "figure_page_url": "https://link.springer.com/article/10.1186/s43067-026-00407-0"
     },
     {
       "id": "doi:10.1038/s41598-026-71833-3",
@@ -4146,38 +3050,6 @@
       "score": 6.5
     },
     {
-      "id": "doi:10.1098/rstb.2024.0464",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Advancing human sensorimotor research through modular robotics: the case of the HRX-1",
-      "url": "https://doi.org/10.1098/rstb.2024.0464",
-      "doi": "10.1098/rstb.2024.0464",
-      "doi_url": "https://doi.org/10.1098/rstb.2024.0464",
-      "summary": "Abstract The HRX-1 is a single-degree-of-freedom, direct-drive, modular and reconfigurable robotic device designed for investigating human sensorimotor control. By examining its use, this case study highlights the opportunities offered by modular, portable and user-centred open-source design approaches for sensorimotor diagnostics and basic neuromechanics research. The robot's architecture enables simple and rapid r...",
-      "abstract": "Abstract The HRX-1 is a single-degree-of-freedom, direct-drive, modular and reconfigurable robotic device designed for investigating human sensorimotor control. By examining its use, this case study highlights the opportunities offered by modular, portable and user-centred open-source design approaches for sensorimotor diagnostics and basic neuromechanics research. The robot's architecture enables simple and rapid reconfiguration, allowing researchers to explore a wide range of experimental questions. When combined with muscle electromyography, functional electrical stimulation and electroencephalography, the system enables investigation of how muscles respond to external forces and how the brain coordinates the responses. These multimodal approaches also support the development of novel movement-assistive strategies for neuromotor rehabilitation. Clinical applications include studies of brain activity patterns in children with dystonia, upper-limb rehabilitation after stroke and therapy for patients with functional neurological disorders. This article is part of the discussion meeting issue ‘Digital healthcare for the management of functional neurological disorders’.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Advancing human sensorimotor research through modular robotics: the case of the HRX-1",
-      "authors": [
-        "Ildar Farkhatdinov",
-        "Joshua Brown",
-        "Aaron Yurkewich",
-        "Etienne Burdet"
-      ],
-      "published": "2026-09-17",
-      "venue": "Philosophical Transactions of the Royal Society B: Biological Sciences",
-      "publisher": "The Royal Society",
-      "source": "crossref",
-      "topics": [],
-      "tags": [
-        "control",
-        "system",
-        "reconfiguration"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.26
-    },
-    {
       "id": "doi:10.1038/s41467-026-77743-2",
       "report_id": "robotics_research_20261023_011616",
       "title": "Leveraging design for collective phototaxis in morphological swarm robotics",
@@ -4215,82 +3087,6 @@
       "score": 8.78,
       "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-77743-2/MediaObjects/41467_2026_77743_Fig3_HTML.png",
       "figure_page_url": "https://www.nature.com/articles/s41467-026-77743-2?error=cookies_not_supported&code=83cea69a-6d55-48e4-9b3d-708f2efb3dc1"
-    },
-    {
-      "id": "doi:10.1007/s42979-026-05297-7",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Collaborative Continual Communicative Learning for Black-Box Visual Place Recognition via Place-Aware Distillation",
-      "url": "https://doi.org/10.1007/s42979-026-05297-7",
-      "doi": "10.1007/s42979-026-05297-7",
-      "doi_url": "https://doi.org/10.1007/s42979-026-05297-7",
-      "summary": "Abstract Visual Place Recognition (VPR) is a cornerstone of long-term robotic autonomy; however, maintaining performance in non-stationary environments requires robust Continual Learning (CL) to mitigate catastrophic forgetting. While conventional CL paradigms often assume internal access to prior models, the emergence of decentralized multi-robot ecosystems demands a transition toward knowledge transfer between het...",
-      "abstract": "Abstract Visual Place Recognition (VPR) is a cornerstone of long-term robotic autonomy; however, maintaining performance in non-stationary environments requires robust Continual Learning (CL) to mitigate catastrophic forgetting. While conventional CL paradigms often assume internal access to prior models, the emergence of decentralized multi-robot ecosystems demands a transition toward knowledge transfer between heterogeneous, black-box systems. This study proposes a sophisticated multi-robot CL framework that facilitates autonomous knowledge acquisition from black-box VPR models encountered during exploration. To ensure the framework’s relevance to state-of-the-art systems, we integrate a combinatorial partitioning strategy inspired by CPlaNet, which enables high-resolution spatial discretization while maintaining training data density, and leverage the \"place-aware\" Stage 1 encoder of Pair-VPR as a robust visual backbone. Central to our methodology is the strategic application of Membership Inference Attacks (MIA) to reconstruct high-fidelity pseudo-training sets, thereby enabling data-free knowledge distillation. To circumvent the sampling inefficiency inherent in high-dimensional latent spaces, we introduce specialized sampling strategies, including Reciprocal Rank and Entropy-based filtering. Extensive experimental validation using the NCLT dataset demonstrates that our approach not only effectively mitigates forgetting but also exhibits remarkable resilience to complex spatial partitions and advanced transformer-based feature representations. These findings confirm the framework’s capacity to facilitate decentralized collaborative learning under strict data-exclusive and black-box constraints in the next generation of autonomous robotic networks.",
-      "figure_url": "./assets/papers/3f97fc852c7e7dca8ccc.png",
-      "figure_alt": "Fig. 1",
-      "authors": [
-        "Kenta Tsukahara",
-        "Tanaka Kanji",
-        "Daiki Iwata",
-        "Jonathan Tay Yu Liang",
-        "Wuhao Xie"
-      ],
-      "published": "2026-09-15",
-      "venue": "SN Computer Science",
-      "publisher": "Springer Nature",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "swarm_self_organization_emergence"
-      ],
-      "tags": [
-        "algorithm",
-        "system",
-        "theory",
-        "swarm",
-        "emergence",
-        "perception"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 8.4,
-      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs42979-026-05297-7/MediaObjects/42979_2026_5297_Fig1_HTML.png",
-      "figure_page_url": "https://link.springer.com/article/10.1007/s42979-026-05297-7"
-    },
-    {
-      "id": "doi:10.64235/40fkfs25",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Learning to Coordinate: A Critical Synthesis of Reinforcement Learning Approaches for Autonomous Robotics in Warehouse Automation",
-      "url": "https://doi.org/10.64235/40fkfs25",
-      "doi": "10.64235/40fkfs25",
-      "doi_url": "https://doi.org/10.64235/40fkfs25",
-      "summary": "The rapid acceleration of e-commerce has placed unprecedented demands on warehouse logistics, creating a compelling use case for autonomous mobile robot fleets operating at scale. Reinforcement learning has emerged as a promising paradigm for addressing the coordination challenges inherent in multi-robot warehouse automation, offering potential advantages over traditional optimization methods in dynamic, partially o...",
-      "abstract": "The rapid acceleration of e-commerce has placed unprecedented demands on warehouse logistics, creating a compelling use case for autonomous mobile robot fleets operating at scale. Reinforcement learning has emerged as a promising paradigm for addressing the coordination challenges inherent in multi-robot warehouse automation, offering potential advantages over traditional optimization methods in dynamic, partially observable environments. Yet despite substantial research investment and promising laboratory demonstrations, the translation of reinforcement learning based approaches to industrial practice remains constrained by unresolved theoretical and engineering challenges. This paper presents a systematic critical synthesis of the literature on reinforcement learning for warehouse robotics, examining 67 peer reviewed studies published between 2021 and 2026 across the intersecting domains of multi-agent path finding, task allocation, and collaborative order fulfillment. The analysis identifies three persistent tensions that structure the field: the tradeoff between centralized coordination and distributed scalability, the challenge of transferring policies trained in simulation to noisy physical environments, and the unresolved relationship between individual robot learning and system level optimization objectives. Our findings indicate that while hierarchical and curriculum based reinforcement learning architectures demonstrate genuine promise for specific subproblems, claims of generalizable superiority over classical methods remain insufficiently supported by evidence from realistic, large scale evaluations. We propose an integrative framework that specifies conditions under which reinforcement learning adds value relative to conventional approaches, with implications for research design and industrial deployment.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Learning to Coordinate: A Critical Synthesis of Reinforcement Learning Approaches for Autonomous Robotics in Warehouse Automation",
-      "authors": [
-        "Victor Ogunrinde"
-      ],
-      "published": "2026-09-10",
-      "venue": "Journal of Science Technology and Social Transformation",
-      "publisher": "",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "review",
-        "algorithm",
-        "control",
-        "system",
-        "theory",
-        "swarm"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 8.56
     },
     {
       "id": "doi:10.1177/02783649261464202",
@@ -4505,40 +3301,6 @@
       "score": 6.8
     },
     {
-      "id": "doi:10.1016/j.array.2026.101190",
-      "report_id": "robotics_research_20260907_170035",
-      "title": "RTSF: An open, schema-validated robot task specification format for vendor-independent description, LLM generation, and multi-platform validation of manipulator tasks",
-      "url": "https://doi.org/10.1016/j.array.2026.101190",
-      "doi": "10.1016/j.array.2026.101190",
-      "doi_url": "https://doi.org/10.1016/j.array.2026.101190",
-      "summary": "Objective: Robot task programming in manufacturing remains tightly coupled to vendor-specific languages, hindering portability and reuse. This paper presents a vendor-neutral, schema-validated format for robot task specification that enables large language model (LLM) generation and multi-robot execution without modifying the task description. Methods: The Robot Task Specification Format (RTSF) is a JSON format with...",
-      "abstract": "Objective: Robot task programming in manufacturing remains tightly coupled to vendor-specific languages, hindering portability and reuse. This paper presents a vendor-neutral, schema-validated format for robot task specification that enables large language model (LLM) generation and multi-robot execution without modifying the task description. Methods: The Robot Task Specification Format (RTSF) is a JSON format with nine step types covering all six control-flow constructs, governed by a JSON Schema (draft-07). A gap analysis against ten existing formats positions RTSF. Schema-guided LLM generation is evaluated on 30 task descriptions across four domains, with a prompt ablation study. A runtime architecture (recursive parser, PDDL converter, BehaviorTree.CPP converter) enables multi-backend execution. A multi-robot experiment validates six scenarios on four platforms: UR5e, Franka FR3, Kinova Gen3, and Denso Cobotta (physical robot). Results: No surveyed format combines a task-level abstraction with a formal JSON Schema, vendor-independent execution, complete control-flow coverage, and schema-guided LLM generation. The multi-robot experiment verifies identical action sequences and arguments across over 500 adapter calls on four platforms using unmodified task files. Schema-guided prompting achieves high construct recall (100% corrected validity); an independent benchmark by three external evaluators confirms generalisability. Prompt ablation confirms that disambiguation and field-name guidance rules contribute roughly equally to recall. Scalability benchmark confirms sub-second processing at 5000 steps. Conclusion: RTSF fills the gap between natural-language task descriptions and heterogeneous execution backends, enabling vendor-independent robot task programming with schema-guided LLM generation and multi-platform validation. The format, examples, scripts, and test suite (107 tests) are released under the MIT licence.",
-      "figure_url": "",
-      "figure_alt": "Main figure for RTSF: An open, schema-validated robot task specification format for vendor-independent description, LLM generation, and multi-platform validation of manipulator tasks",
-      "authors": [
-        "Luigi Gargioni"
-      ],
-      "published": "2026-09-01",
-      "venue": "Array",
-      "publisher": "Elsevier BV",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "control",
-        "review",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "review"
-      ],
-      "score": 5.46
-    },
-    {
       "id": "doi:10.1016/j.isatra.2026.05.023",
       "report_id": "robotics_research_20260907_170035",
       "title": "Observer-based hierarchical distributed optimal robust safety consensus control of multi-robot systems under actuator faults",
@@ -4571,45 +3333,6 @@
         "algorithm_design"
       ],
       "score": 4.78
-    },
-    {
-      "id": "doi:10.1016/j.ohx.2026.e00806",
-      "report_id": "robotics_research_20260907_170035",
-      "title": "Fin-Ray soft gripper for object manipulation with multi-robot systems",
-      "url": "https://doi.org/10.1016/j.ohx.2026.e00806",
-      "doi": "10.1016/j.ohx.2026.e00806",
-      "doi_url": "https://doi.org/10.1016/j.ohx.2026.e00806",
-      "summary": "Soft robotic grippers are attractive for cooperative object transport in multi-robot systems because they tolerate positioning errors and reduce the risk of damage to fragile items. However, many Fin-Ray effect grippers lack integrated force feedback, require empirical tuning of geometry, and are not documented as open hardware, which limits their adoption in research and teaching platforms. This work presents the d...",
-      "abstract": "Soft robotic grippers are attractive for cooperative object transport in multi-robot systems because they tolerate positioning errors and reduce the risk of damage to fragile items. However, many Fin-Ray effect grippers lack integrated force feedback, require empirical tuning of geometry, and are not documented as open hardware, which limits their adoption in research and teaching platforms. This work presents the design, fabrication, instrumentation, and validation of an open-source Fin-Ray soft gripper tailored for caging-based manipulation with mobile robots. The gripper combines 3D-printed TPU fingers optimized via finite element analysis, a thin-film piezo-resistive force sensor, and an STM32-based proportional controller that regulates gripping force in real time. The complete hardware stack, including mechanical models, firmware, and a Python graphical interface for monitoring and control, is released as open design files. The sensor was characterized in the range from approximately 0.1 N to 5 N. A third-order polynomial calibration yields an average accuracy of 70.8 % over this interval, with reduced accuracy at very low forces, and an average coefficient of variation of 1.10 %, which indicates highly repeatable measurements. Static closed-loop tests against a rigid object show convergence to a 0.981 N force setpoint with small steady-state error. Dynamic interaction tests confirm that the controller compensates for external perturbations by adjusting the gripper aperture. Energy measurements reveal an average current consumption near 250 mA during regulation, with peaks around 1 A when rejecting disturbances. These results indicate that the proposed gripper is suitable as a low-cost, reproducible end-effector for cooperative manipulation experiments in multi-robot systems.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Fin-Ray soft gripper for object manipulation with multi-robot systems",
-      "authors": [
-        "Santiago Velasquez",
-        "Alejandro Toro-Ossaba",
-        "Daniel Sanin-Villa",
-        "Juan David Núñez",
-        "David Rozo-Osorio",
-        "Isis Bonet",
-        "Mario Góngora",
-        "Mario A. Giraldo",
-        "Juan C. Tejada"
-      ],
-      "published": "2026-09-01",
-      "venue": "HardwareX",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "structure_design"
-      ],
-      "score": 4.7
     },
     {
       "id": "doi:10.1016/j.eswa.2026.132587",
@@ -4884,47 +3607,6 @@
       "figure_page_url": "https://link.springer.com/article/10.1007/s10791-026-10499-x"
     },
     {
-      "id": "doi:10.3390/s26175514",
-      "report_id": "robotics_research_20260907_170035",
-      "title": "Agricultural Cyber-Physical Systems: Research Progress in Perception-Driven Multi-Robot Coordination and Logistics in Unstructured Environments",
-      "url": "https://doi.org/10.3390/s26175514",
-      "doi": "10.3390/s26175514",
-      "doi_url": "https://doi.org/10.3390/s26175514",
-      "summary": "Driven by the escalating global agricultural workforce shortage and the urgent need to meet the “Zero Hunger” mandate, the automation of harvest–transport workflows has emerged as a cornerstone of Agriculture 4.0. This paper highlights the latest research progress in multi-robot collaborative logistics scheduling across highly unstructured farming environments, underpinned by cutting-edge spatial perception and digi...",
-      "abstract": "Driven by the escalating global agricultural workforce shortage and the urgent need to meet the “Zero Hunger” mandate, the automation of harvest–transport workflows has emerged as a cornerstone of Agriculture 4.0. This paper highlights the latest research progress in multi-robot collaborative logistics scheduling across highly unstructured farming environments, underpinned by cutting-edge spatial perception and digital twin frameworks. Initially, we summarize the technological leap from conventional 2D geometric mapping to multi-modal semantic 3D reconstruction—fusing light detection and ranging (LiDAR), unmanned aerial vehicle (UAV) imagery, and spatial data—to enable high-fidelity forward-looking predictions. The discussion then transitions to algorithmic advancements, emphasizing the shift from traditional centralized operations research to decentralized, data-driven approaches such as Multi-Agent Reinforcement Learning (MARL). We also explore micro-kinematic predictive control mechanisms and the growing integration of ecological sustainability metrics into routing models. To demonstrate practical engineering progress, multi-agent implementations are analyzed across three typical spatial settings: high-throughput continuous relays in open fields, global navigation satellite system (GNSS)-denied discrete routing in dense orchards, and close-proximity human–robot collaboration (HRC) in smart greenhouses. Finally, we identify the remaining barriers to the large-scale commercialization of Agricultural Cyber-Physical Systems (ACPS), such as the “Sim-to-Real” gap restricted by edge-computing capacities, unclosed economic loops, and HRC ethical dilemmas, offering a forward-looking roadmap for next-generation resilient agricultural networks.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Agricultural Cyber-Physical Systems: Research Progress in Perception-Driven Multi-Robot Coordination and Logistics in Unstructured Environments",
-      "authors": [
-        "Jun Zhang",
-        "Tiantian Jing",
-        "Ziqi Tian",
-        "Honglei Zhang",
-        "Dong Lv",
-        "Zhong Tang"
-      ],
-      "published": "2026-08-31",
-      "venue": "Sensors",
-      "publisher": "MDPI AG",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "perception",
-        "structure",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 4.68
-    },
-    {
       "id": "doi:10.5875/4r9b0722",
       "report_id": "robotics_research_20260907_170035",
       "title": "Multi-Objective Task Allocation and Path Planning in Heterogeneous Multi-Robot Systems Using Hierarchical Framework and Reinforcement Learning",
@@ -5073,41 +3755,6 @@
       "figure_page_url": "https://www.nature.com/articles/s41467-026-76768-x?error=cookies_not_supported&code=21c09d3a-6eb6-4ab5-b9a2-465cfc13e29a"
     },
     {
-      "id": "doi:10.1007/s11432-025-4909-6",
-      "report_id": "robotics_research_20260907_170035",
-      "title": "Wireless communication empowers online scheduling of partially-observable transportation multi-robot systems in a smart factory",
-      "url": "https://doi.org/10.1007/s11432-025-4909-6",
-      "doi": "10.1007/s11432-025-4909-6",
-      "doi_url": "https://doi.org/10.1007/s11432-025-4909-6",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Wireless communication empowers online scheduling of partially-observable transportation multi-robot systems in a smart factory",
-      "authors": [
-        "Yaxin Liao",
-        "Qimei Cui",
-        "Kwang-Cheng Chen",
-        "Xiong Li",
-        "Jinlian Chen",
-        "Xiyu Zhao",
-        "Xiaofeng Tao",
-        "Ping Zhang"
-      ],
-      "published": "2026-08-27",
-      "venue": "Science China Information Sciences",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "swarm",
-        "system"
-      ],
-      "content_types": [],
-      "score": 7.4
-    },
-    {
       "id": "doi:10.1007/s44443-026-01113-7",
       "report_id": "robotics_research_20260827_152738",
       "title": "HMEC: a robot number optimization algorithm for coverage path planning with heterogeneous multiple robots",
@@ -5212,73 +3859,6 @@
       "score": 7.58,
       "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44182-026-00111-1/MediaObjects/44182_2026_111_Fig1_HTML.png",
       "figure_page_url": "https://www.nature.com/articles/s44182-026-00111-1?error=cookies_not_supported&code=da45f92d-beb2-450b-bf00-2e600dce14ee"
-    },
-    {
-      "id": "doi:10.1007/s44430-026-00039-z",
-      "report_id": "robotics_research_20260824_232632",
-      "title": "Safety-aware multi-robot coordination in industrial cyber-physical systems using potential fields and handcrafted communication",
-      "url": "https://doi.org/10.1007/s44430-026-00039-z",
-      "doi": "10.1007/s44430-026-00039-z",
-      "doi_url": "https://doi.org/10.1007/s44430-026-00039-z",
-      "summary": "Abstract Industrial cyber-physical systems increasingly rely on coordinated multi-robot fleets to perform manufacturing, logistics, and assembly tasks within shared workspaces. Achieving efficient task completion while limiting inter-robot collisions remains challenging as fleet size and interaction density increase. This paper presents a safety-aware heuristic coordination framework evaluated in a simulated industr...",
-      "abstract": "Abstract Industrial cyber-physical systems increasingly rely on coordinated multi-robot fleets to perform manufacturing, logistics, and assembly tasks within shared workspaces. Achieving efficient task completion while limiting inter-robot collisions remains challenging as fleet size and interaction density increase. This paper presents a safety-aware heuristic coordination framework evaluated in a simulated industrial CPS environment based on the Multi-Agent Particle Environment. Five coordination policies are examined: Random navigation, Greedy nearest-workstation navigation, Greedy navigation with artificial potential-field repulsion, Optimal Reciprocal Collision Avoidance, and a composite Safety-Augmented Coordination Policy combining proportional navigation, static workstation assignment, artificial potential-field repulsion, and a manually defined four-dimensional communication vector. Experiments conducted over 30 paired episodes with four robots showed that Greedy achieved 100% ever-reached workstation coverage and simultaneous full coverage in 97% of the episodes. SACP achieved 85% ever-reached coverage and a 50% full-coverage success rate but recorded a higher collision frequency than Random and Greedy, indicating that its repulsion and communication mechanisms did not consistently improve collision avoidance under the tested configuration. Greedy+APF and ORCA provided stronger reactive baselines for interpreting the task-performance and collision behavior of SACP. Communication activity varied across navigation, collision-proximity, and workstation-arrival phases. Scalability experiments involving two to six robots showed increasingly negative normalized reward and higher collision exposure in the larger tested configurations, although no formal scaling law was established. The findings demonstrate the limitations of the current heuristic integration and support further research on dynamic task assignment, controlled component evaluation, stronger collision-avoidance mechanisms, learned communication, and end-to-end MARL training.",
-      "figure_url": "./assets/papers/1ce7329788f93fe37103.png",
-      "figure_alt": "Fig. 2",
-      "authors": [
-        "Bernard Kyiewu",
-        "Clinton Amponsah",
-        "Linda Bessa-Simons",
-        "Andrew Oppong-Asante",
-        "Caleb Boakye Yiadom"
-      ],
-      "published": "2026-08-24",
-      "venue": "Discover Robotics",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "structure",
-        "swarm",
-        "system"
-      ],
-      "score": 5.98,
-      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs44430-026-00039-z/MediaObjects/44430_2026_39_Fig2_HTML.png",
-      "figure_page_url": "https://link.springer.com/article/10.1007/s44430-026-00039-z"
-    },
-    {
-      "id": "doi:10.34133/cesci.0025",
-      "report_id": "robotics_research_20260827_152738",
-      "title": "Socially Consistent Multi-Robot Navigation Using Decoupled Planning and Trajectory Coordination",
-      "url": "https://doi.org/10.34133/cesci.0025",
-      "doi": "10.34133/cesci.0025",
-      "doi_url": "https://doi.org/10.34133/cesci.0025",
-      "summary": "The successful integration of mobile robots in human-centric environments requires navigation that is not only safe and efficient but also consistent and compliant with social conventions—key precursors for human comfort and acceptance. Most human-aware navigation research targets the local planner, generating short-horizon, sensing-dependent reactive behavior around nearby humans. However, some social conventions a...",
-      "abstract": "The successful integration of mobile robots in human-centric environments requires navigation that is not only safe and efficient but also consistent and compliant with social conventions—key precursors for human comfort and acceptance. Most human-aware navigation research targets the local planner, generating short-horizon, sensing-dependent reactive behavior around nearby humans. However, some social conventions are long-horizon routing choices that are better established at the global planning level, where the positions of individual humans are either unobservable or likely to be stale by the time that the robot arrives. We develop a partially decentralized global planning system that encodes social conventions and coordinates multiple robots, complementing local planners that react to dynamically sensed humans. First, we introduce a general mechanism for embedding sensing-independent social conventions into a modified A* cost function. Planned paths are shared across the fleet to collaboratively build a shared social graph of established routes, enforcing path consistency and reducing future planning effort. Second, we leverage the resulting structure of these socially consistent paths to formulate multi-robot trajectory coordination as a mixed-integer convex program. While the underlying optimization is solved centrally, the constraint generation is distributed across the fleet, enabling efficient computation of conflict-free trajectories. Through simulation and hardware experiments, we demonstrate that viewing global social path planning and multi-robot trajectory coordination as a single system, rather than independent problems, produces socially consistent, repeatable paths and simplifies multi-robot coordination.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Socially Consistent Multi-Robot Navigation Using Decoupled Planning and Trajectory Coordination",
-      "authors": [
-        "Matthew M. Sato",
-        "Kincho H. Law"
-      ],
-      "published": "2026-08-23",
-      "venue": "Civil Engineering Sciences",
-      "publisher": "American Association for the Advancement of Science (AAAS)",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm"
-      ],
-      "score": 7.9
     },
     {
       "id": "doi:10.1126/sciadv.aeg9191",
@@ -5491,36 +4071,6 @@
       "score": 8.38,
       "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10514-026-10261-8/MediaObjects/10514_2026_10261_Fig1_HTML.png",
       "figure_page_url": "https://link.springer.com/article/10.1007/s10514-026-10261-8"
-    },
-    {
-      "id": "doi:10.1002/advs.76898",
-      "report_id": "robotics_research_20260821_164520",
-      "title": "Tri‐WOB: A Bistability‐Driven Variable Stiffness Origami Structure for Soft Robotic Arms",
-      "url": "https://doi.org/10.1002/advs.76898",
-      "doi": "10.1002/advs.76898",
-      "doi_url": "https://doi.org/10.1002/advs.76898",
-      "summary": "Soft robotic arms offer high compliance but suffer from limited load-bearing capacity and energy-intensive stiffness programming. Here, we present a bistability-enabled origami structure, Tri-WOB, composed of three Waterbomb-origami-based (WOB) units that achieve rapid, discrete, and energy-free stiffness reconfiguration. When stacked into a modular robotic arm, Tri-WOB enables large deformation while allowing stiff...",
-      "abstract": "Soft robotic arms offer high compliance but suffer from limited load-bearing capacity and energy-intensive stiffness programming. Here, we present a bistability-enabled origami structure, Tri-WOB, composed of three Waterbomb-origami-based (WOB) units that achieve rapid, discrete, and energy-free stiffness reconfiguration. When stacked into a modular robotic arm, Tri-WOB enables large deformation while allowing stiffness modulation to define discrete end configurations, thereby improving positioning accuracy and repeatability. In the fully stiff configuration, the arm supports loads an order of magnitude greater than in the compliant state, while hybrid stiffness states preserve load-bearing capacity during controlled directional bending. By leveraging structural bistability rather than powered stiffening mechanisms, this work proposes a novel design for energy-efficient variable stiffness in origami robotics.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Tri‐WOB: A Bistability‐Driven Variable Stiffness Origami Structure for Soft Robotic Arms",
-      "authors": [
-        "Lingchen Kong",
-        "Yaoyao Fiona Zhao"
-      ],
-      "published": "2026-08-07",
-      "venue": "Advanced Science",
-      "publisher": "Wiley",
-      "source": "openalex",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "control",
-        "reconfiguration",
-        "structure",
-        "theory"
-      ],
-      "score": 8.38
     },
     {
       "id": "doi:10.1177/09544062261472156",
@@ -6698,29 +5248,6 @@
         "algorithm_design"
       ],
       "score": 7.6
-    },
-    {
-      "id": "doi:10.48550/arxiv.2610.31929",
-      "report_id": "robotics_research_20261217_172935",
-      "title": "Robotic Budding: From Homogeneous Cells to Diverse Morphologies in Physical Self-Reproduction",
-      "url": "https://arxiv.org/abs/2610.31929",
-      "doi": "10.48550/arXiv.2610.31929",
-      "doi_url": "https://doi.org/10.48550/arXiv.2610.31929",
-      "summary": "A standardized magnetic-docking modular robot demonstrates budding-style physical self-reproduction into distinct morphologies, establishing a hardware benchmark for repeated module collection, docking, and separation.",
-      "abstract": "A single standardized module with a magnetic docking interface and two actuated joints folds from a planar state into multiple three-dimensional morphologies. Hardware demonstrations show a parent robot collecting and docking spare modules to build and separate a structurally identical offspring, although the current procedure is teleoperated.",
-      "abstract_source": "arxiv",
-      "abstract_source_url": "https://arxiv.org/abs/2610.31929",
-      "figure_url": "",
-      "figure_alt": "Main figure for Robotic Budding: From Homogeneous Cells to Diverse Morphologies in Physical Self-Reproduction",
-      "authors": ["Siyuan Zhang", "Junyan Liu", "Wanglin He", "Hod Lipson"],
-      "published": "2026-10-29",
-      "venue": "arXiv",
-      "publisher": "Cornell University",
-      "source": "consensus",
-      "topics": ["modular_reconfigurable_robotics"],
-      "tags": ["modular", "docking", "self-reconfiguration", "morphology", "hardware"],
-      "content_types": ["structure_design", "algorithm_design"],
-      "score": 8.2
     }
   ]
 }
