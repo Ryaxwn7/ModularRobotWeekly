@@ -201,8 +201,8 @@
       "abstract": "Reconfigurable robots can adjust their footprint to cross narrow passages, but the effect of morphology on route selection is less clear. We investigate navigation on a discrete position–heading–morphology graph with seven terminal configurations of a four-module planar robot. A prespecified 24-scenario benchmark was evaluated using grid refinement, conservative collision checks, route-first ablations, a tie-complete projection-gap audit, and matched continuous shortcutting. On the fine lattice, $$I\\leftrightarrow L$$ improved on Fixed-L in 9/24 scenarios, and Full-7 provided an additional lexicographic benefit in 7/24. Both classifications persisted in all scenarios when the grid spacing was halved. Six true projection gaps were detected for each morphology library. Under matched continuous refinement, joint Full-7 outperformed the original route-lock comparator in 14/24 scenarios, tied in six, and was outperformed in four. An additional comparison with up to five projected route candidates recovered executable schedules in 15/24 scenarios; after the same continuous refinement, joint planning was better in three, equal in eight, and worse in four of those 15. Separate denser transition sampling preserved the 21 terminal-pair classifications, while illustrative finite action penalties reduced the value of additional morphologies. The evidence supports morphology-aware route selection under geometry that couples passage orientation and transition continuity, but not universal superiority over sequential planning.",
       "abstract_source": "openalex",
       "abstract_source_url": "https://doi.org/10.1007/s44430-026-00056-y",
-      "figure_url": "",
-      "figure_alt": "Main figure for Morphology aware route selection for reconfigurable robot navigation in constrained environments",
+      "figure_url": "./assets/papers/29e9379b6bfa8a5300e9.png",
+      "figure_alt": "Seven four-square shapes are labeled I, J, L, O, S, T, and Z. The transition matrix marks all pairs as direct except J–S, J–T, O–S, S–Z, and T–Z. These pairs can be reached through intermediate shapes.",
       "authors": [
         "Mustafa Wassef Hasan"
       ],
@@ -222,7 +222,9 @@
         "algorithm_design",
         "structure_design"
       ],
-      "score": 5.3
+      "score": 5.3,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs44430-026-00056-y/MediaObjects/44430_2026_56_Fig1_HTML.png",
+      "figure_page_url": "https://link.springer.com/article/10.1007/s44430-026-00056-y"
     },
     {
       "id": "doi:10.51244/ijrsi.2026.1311000233",
@@ -1144,8 +1146,8 @@
       "abstract": "",
       "abstract_source": "",
       "abstract_source_url": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Leveraging fruit fly behavior and adaptive velocity for high-performance swarm robotics: the adaptive velocity inspired robot fruit fly algorithm",
+      "figure_url": "./assets/papers/f71fc21ea11635c7308d.png",
+      "figure_alt": "Robot target searching trajectory for static targets with robots starting in different region",
       "authors": [
         "Vikram Garg"
       ],
@@ -1163,7 +1165,9 @@
       "content_types": [
         "algorithm_design"
       ],
-      "score": 4.7
+      "score": 4.7,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12065-026-01285-1/MediaObjects/12065_2026_1285_Fig6_HTML.png",
+      "figure_page_url": "https://link.springer.com/article/10.1007/s12065-026-01285-1?error=cookies_not_supported&code=3cbc901d-8c57-4b07-9e1c-5640b25b925c"
     },
     {
       "id": "title:mekanisme histerisis darurat untuk artificial potential field (apf) pada multi-robot omnidireksional",
@@ -2943,8 +2947,8 @@
       "doi_url": "https://doi.org/10.1038/s41598-026-71833-3",
       "summary": "Having access to a floor plan upon arrival enables first responders to act swiftly and efficiently. This study investigates the use of robotic swarms for autonomous environment mapping, with the aim of generating maps before emergency personnel arrive at the scene. We introduce BICLARE, a lightweight exploration algorithm inspired by ant-colony pheromone-based communication and navigation. BICLARE employs a confiden...",
       "abstract": "Having access to a floor plan upon arrival enables first responders to act swiftly and efficiently. This study investigates the use of robotic swarms for autonomous environment mapping, with the aim of generating maps before emergency personnel arrive at the scene. We introduce BICLARE, a lightweight exploration algorithm inspired by ant-colony pheromone-based communication and navigation. BICLARE employs a confidence model to estimate cell occupancy within a map and optimizes target selection based on travel time and battery estimates to improve efficiency. The algorithm is designed to run efficiently on low-cost hardware. The performance of BICLARE is validated through simulated experiments in diverse and dynamic environments, demonstrating accurate mapping and robust coverage even in the presence of noise and uncertainty. Field trials further confirm the feasibility of the approach on low-cost COTS devices.",
-      "figure_url": "",
-      "figure_alt": "Main figure for BICLARE: bio-inspired collaborative lightweight algorithm for robust swarm exploration",
+      "figure_url": "./assets/papers/447dc9a81c1eff1de8d6.png",
+      "figure_alt": "Algorithm 1",
       "authors": [
         "Hugo van Dijk",
         "Suryansh Sharma",
@@ -2972,7 +2976,9 @@
         "structure_design",
         "algorithm_design"
       ],
-      "score": 6.0
+      "score": 6.0,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-71833-3/MediaObjects/41598_2026_71833_Figa_HTML.png",
+      "figure_page_url": "https://www.nature.com/articles/s41598-026-71833-3?error=cookies_not_supported&code=9ed60aea-b822-4b19-aeb6-33402267a9e2"
     },
     {
       "id": "doi:10.1016/j.engappai.2026.116325",
@@ -3020,8 +3026,8 @@
       "doi_url": "https://doi.org/10.1038/s41598-026-70946-z",
       "summary": "Abstract This paper presents an integrated framework for multi-robot task allocation and area coverage using an MQTT-based cloud communication architecture for waypoint delivery. A cost-based allocation strategy is proposed, incorporating factors such as battery level, robot age, approximate path distance, and number of turns required for coverage to optimize robot-to-region assignments using the Hungarian algorithm...",
       "abstract": "Abstract This paper presents an integrated framework for multi-robot task allocation and area coverage using an MQTT-based cloud communication architecture for waypoint delivery. A cost-based allocation strategy is proposed, incorporating factors such as battery level, robot age, approximate path distance, and number of turns required for coverage to optimize robot-to-region assignments using the Hungarian algorithm. For coverage, an A*-assisted Boustrophedon path planning algorithm is utilized, improving coverage efficiency and enabling effective navigation. The system is implemented using ROS2 with MQTT-based cloud communication for waypoint delivery and validated through simulations and hardware experiments. Across the simulated cases, the exact assignment attains a lower total allocation cost than distance-only, uniform, and greedy battery-aware selection rules scored on the same objective, with a mean saving of 11.0% over the greedy baseline, and the hardware trials achieved 93.3–96.4% area coverage. The cloud component is demonstrated as a feasible and practical waypoint delivery mechanism with measured latency of 120 to 180 ms and zero message loss; a rigorous comparison against edge or onboard alternatives is identified as future work. The primary contribution of this work is an integrated, cloud-assisted multi-robot coverage framework that couples cost-aware task allocation with A*-assisted coverage path planning, and validates the complete pipeline in both simulation and real-world hardware experiments.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Maximizing area coverage for multi-robots using cloud",
+      "figure_url": "./assets/papers/4b58780bc91a02b2e227.png",
+      "figure_alt": "Fig. 1",
       "authors": [
         "Nithul Bagathi",
         "S. M. Bhagya P. Samarakoon",
@@ -3047,7 +3053,9 @@
         "structure_design",
         "algorithm_design"
       ],
-      "score": 6.5
+      "score": 6.5,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-70946-z/MediaObjects/41598_2026_70946_Fig1_HTML.png",
+      "figure_page_url": "https://www.nature.com/articles/s41598-026-70946-z?error=cookies_not_supported&code=37613ee2-4382-4931-a686-f45564a8cce2"
     },
     {
       "id": "doi:10.1038/s41467-026-77743-2",
@@ -3138,8 +3146,8 @@
       "doi_url": "https://doi.org/10.1007/s12065-026-01257-5",
       "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：swarm_intelligence_robotics、engineering_system_design。请通过 DOI 或原文链接查看完整摘要。",
       "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for Survival probability-weighted clustering for UAV-based multi-robot task allocation in disaster response",
+      "figure_url": "./assets/papers/75f26cbfb63185c403ea.png",
+      "figure_alt": "Fig. 3",
       "authors": [
         "Abdullah Osman",
         "Tarık Küçükdeniz"
@@ -3158,7 +3166,9 @@
       "content_types": [
         "algorithm_design"
       ],
-      "score": 4.5
+      "score": 4.5,
+      "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12065-026-01257-5/MediaObjects/12065_2026_1257_Fig3_HTML.png",
+      "figure_page_url": "https://link.springer.com/article/10.1007/s12065-026-01257-5?error=cookies_not_supported&code=7d216910-7a32-47a2-9363-50da403df194"
     },
     {
       "id": "doi:10.3390/app16178852",
