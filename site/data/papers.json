@@ -1,7 +1,201 @@
 {
-  "updated_at": "2026-12-24T18:58:29",
+  "updated_at": "2026-12-31T19:08:58",
   "repository_url": "https://github.com/Ryaxwn7/ModularRobotWeekly",
   "papers": [
+    {
+      "id": "doi:10.54388/jkues.v5i4.383",
+      "report_id": "robotics_research_20261231_190858",
+      "title": "Energy-Efficient Multi-Robot Task Allocation in Warehouses: A Critical Survey from MILP to Deep MARL",
+      "url": "https://doi.org/10.54388/jkues.v5i4.383",
+      "doi": "10.54388/jkues.v5i4.383",
+      "doi_url": "https://doi.org/10.54388/jkues.v5i4.383",
+      "summary": "Energy consumption is an increasingly important operating cost and sustainability concern in automated warehouses, yet most multi-robot task allocation (MRTA) research optimizes time and throughput first and treats energy as secondary. This paper surveys energy-efficient MRTA methods for warehouse environments and organizes them into three families: mixed-integer linear programming (MILP), heuristic and metaheuristi...",
+      "abstract": "Energy consumption is an increasingly important operating cost and sustainability concern in automated warehouses, yet most multi-robot task allocation (MRTA) research optimizes time and throughput first and treats energy as secondary. This paper surveys energy-efficient MRTA methods for warehouse environments and organizes them into three families: mixed-integer linear programming (MILP), heuristic and metaheuristic methods (GA, PSO, ACO, SA), and learning-based methods, including reinforcement learning and multi-agent reinforcement learning (MARL). For each family, we examine the energy models it assumes, its scalability and real-time characteristics, and its handling of robot heterogeneity and dynamic task arrivals, and we compare the families against these criteria. The review shows that no single family satisfies optimality, real-time responsiveness, scalability, and robustness to uncertainty at the same time, and that few studies jointly address heterogeneous fleets, dynamic tasks, and path-aware energy modeling. We conclude with a prioritized research agenda centered on hybrid optimization, multi-objective formulations, and standardized energy-aware benchmarks.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.54388/jkues.v5i4.383",
+      "figure_url": "",
+      "figure_alt": "Main figure for Energy-Efficient Multi-Robot Task Allocation in Warehouses: A Critical Survey from MILP to Deep MARL",
+      "authors": [
+        "Saddam Bakhat",
+        "Syed Zain Ul Abideen",
+        "Fatima Sarwar"
+      ],
+      "published": "2026-12-30",
+      "venue": "Journal of Karary University for Engineering and Science",
+      "publisher": "Karary University",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "algorithm",
+        "review",
+        "swarm",
+        "theory"
+      ],
+      "content_types": [
+        "review"
+      ],
+      "score": 8.18
+    },
+    {
+      "id": "doi:10.1007/s10846-026-02488-5",
+      "report_id": "robotics_research_20261231_190858",
+      "title": "A Novel Virtual Geometry Shadowing Approach For Multi-Robot Formation Control In Dynamic Environments",
+      "url": "https://doi.org/10.1007/s10846-026-02488-5",
+      "doi": "10.1007/s10846-026-02488-5",
+      "doi_url": "https://doi.org/10.1007/s10846-026-02488-5",
+      "summary": "Abstract Existing multi-robot cooperative transport techniques suffer from continuous communication dependency to maintain load-supporting configurations. Leader-Follower schemes require constant communication between robots, while centralized virtual structure approaches demand continuous position feedback. As multi-robot fleets scale up in logistics automation and smart factory environments, continuous inter-robot...",
+      "abstract": "Abstract Existing multi-robot cooperative transport techniques suffer from continuous communication dependency to maintain load-supporting configurations. Leader-Follower schemes require constant communication between robots, while centralized virtual structure approaches demand continuous position feedback. As multi-robot fleets scale up in logistics automation and smart factory environments, continuous inter-robot communication loads the shared wireless channel with control-rate traffic and creates computational bottlenecks, posing critical risks to the stable transport of fragile payloads. This paper proposes the Shadowing technique to resolve this communication dependency. The key innovation is that robots maintain formation and continue transport during communication outages by following a pre-transmitted time-space trajectory of the virtual polygon framework. Each robot independently maintains its assigned position based on pre-stored timestamps. Communication is only required when dynamic obstacles are detected or positional errors exceed thresholds. Through experiments across 16, 200 trials per path planner (3 map types $$\\times $$ × 4 obstacle densities $$\\times $$ × 3 formation methods $$\\times $$ × 3 formation sizes (2, 4, and 6 robots) $$\\times $$ × 150 trials), using Anytime D* as the path planning backbone, Shadowing achieved an average reduction in communication message count of $$93.8\\%$$ 93.8 % , $$94.3\\%$$ 94.3 % , and $$95.5\\%$$ 95.5 % relative to Leader-Follower for 2-, 4-, and 6-robot formations respectively, and $$97.8\\%$$ 97.8 % , $$97.0\\%$$ 97.0 % , and $$97.4\\%$$ 97.4 % relative to Centralized-VS; these communication-reduction figures refer to message counts, and a complementary data-volume analysis is reported as well. In this quantitative campaign, each dynamic obstacle appears at a random time uniformly distributed over 1– $$2\\,\\textrm{s}$$ 2 s and remains static thereafter; continuously moving obstacles are evaluated separately in a physics-based Gazebo study. Shadowing completed missions $$25.0\\%$$ 25.0 % , $$21.2\\%$$ 21.2 % , and $$21.5\\%$$ 21.5 % faster than Leader-Follower across the three formation sizes, while incurring only 4.6– $$10.0\\%$$ 10.0 % longer mission time than Centralized-VS in exchange for a 42– $$48\\%$$ 48 % reduction in formation error. Under the A* path planning baseline, the corresponding figures were $$93.7\\%$$ 93.7 % , $$93.7\\%$$ 93.7 % , and $$94.8\\%$$ 94.8 % message-count reduction relative to Leader-Follower; $$97.8\\%$$ 97.8 % , $$96.8\\%$$ 96.8 % , and $$97.0\\%$$ 97.0 % relative to Centralized-VS; $$19.4\\%$$ 19.4 % – $$23.9\\%$$ 23.9 % faster than Leader-Follower; and 45– $$51\\%$$ 51 % lower formation error than Centralized-VS. The absolute message gap between Shadowing and the baselines grows roughly linearly with the number of robots, since Shadowing’s broadcast count is governed by event rate (initial trajectory, dynamic-obstacle replanning, and realignment) rather than by control frequency, while the reduction ratio remains above $$93\\%$$ 93 % relative to Leader-Follower and above $$96\\%$$ 96 % relative to Centralized-VS across all evaluated formation sizes. Zero mission failures and zero formation collapses were recorded for the Shadowing technique across all conditions under both planners. Throughout all conditions, communication consists of a single initial trajectory broadcast augmented by event-triggered broadcasts for dynamic-obstacle replanning and for realignment when the position error exceeds $$\\varepsilon _{\\max }$$ ε max .",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.1007/s10846-026-02488-5",
+      "figure_url": "",
+      "figure_alt": "Main figure for A Novel Virtual Geometry Shadowing Approach For Multi-Robot Formation Control In Dynamic Environments",
+      "authors": [
+        "Hoolark Jung",
+        "Donghyun Lee",
+        "Hyunchul Tae"
+      ],
+      "published": "2026-12-30",
+      "venue": "Journal of Intelligent &amp; Robotic Systems",
+      "publisher": "Springer Science and Business Media LLC",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "algorithm",
+        "control",
+        "swarm",
+        "system",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 5.88
+    },
+    {
+      "id": "doi:10.1007/s10846-026-02477-8",
+      "report_id": "robotics_research_20261231_190858",
+      "title": "Deep Learning-Based Fast Inference of Team Performance in Heterogeneous Multi-Robot Systems",
+      "url": "https://doi.org/10.1007/s10846-026-02477-8",
+      "doi": "10.1007/s10846-026-02477-8",
+      "doi_url": "https://doi.org/10.1007/s10846-026-02477-8",
+      "summary": "Abstract The effectiveness of multi-robot teams depends on various factors, including the size of the team, the capabilities of each individual robot, the synergies between them, and the coordination strategies employed. However, current studies on multi-robot task allocation often assume pre-established teams, which results in a focus on optimizing resources rather than designing teams from a diverse range of robot...",
+      "abstract": "Abstract The effectiveness of multi-robot teams depends on various factors, including the size of the team, the capabilities of each individual robot, the synergies between them, and the coordination strategies employed. However, current studies on multi-robot task allocation often assume pre-established teams, which results in a focus on optimizing resources rather than designing teams from a diverse range of robots or selecting the most suitable team from a set of potential configurations. Our research focuses on predicting a team’s performance in a given mission based on its composition. This task has significant implications for selecting or designing multi-robot teams, as it helps to optimize performance while minimizing costs. To this end, we propose a novel fast inference method for estimating team performance using supervised learning in multi-robot task allocation situations. We considered a general multi-robot task allocation issue for spatially distributed missions. For evaluation purposes, we used a large dataset of varied problem instances, two different solvers, and five different team performance metrics derived from the solutions computed by these solvers. The results demonstrate that long short-term memory recurrent neural networks, aided by convolutional layers, can accurately predict team performance metrics such as makespans and intra-team communication metrics derived from the solutions obtained by the two solvers. We also highlight the efficacy of transfer learning in fine-tuning models from a simpler sub-optimal solver to a more complex, optimal solver, demonstrating improved accuracy with reduced training set size and computational burden.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.1007/s10846-026-02477-8",
+      "figure_url": "",
+      "figure_alt": "Main figure for Deep Learning-Based Fast Inference of Team Performance in Heterogeneous Multi-Robot Systems",
+      "authors": [
+        "Mohammed Yusuf Ansari",
+        "Eduardo Feo Flushing",
+        "Mohammed Ishaq",
+        "Mohammed Yaqoob",
+        "Gianni A. Di Caro"
+      ],
+      "published": "2026-12-30",
+      "venue": "Journal of Intelligent &amp; Robotic Systems",
+      "publisher": "Springer Science and Business Media LLC",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "algorithm",
+        "control",
+        "swarm",
+        "system",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 5.8
+    },
+    {
+      "id": "doi:10.17762/jidmis.v3.7599",
+      "report_id": "robotics_research_20261231_190858",
+      "title": "Neuromorphic Edge Computing Framework for Real-Time Swarm Robotics with Adaptive Collective Intelligence",
+      "url": "https://doi.org/10.17762/jidmis.v3.7599",
+      "doi": "10.17762/jidmis.v3.7599",
+      "doi_url": "https://doi.org/10.17762/jidmis.v3.7599",
+      "summary": "Robotic swarms that are independent of the cloud in Industry 4.0 suffer severe disadvantages, such as cloud dependence, energy wasting, and delay in the communication, which prevent the real-time collaboration in resource-constrained scenarios. In this paper, we propose the first end-to-end neuromorphic swarm robotics edge computing framework for real-time multi-object detection and tracking that combines bio-inspir...",
+      "abstract": "Robotic swarms that are independent of the cloud in Industry 4.0 suffer severe disadvantages, such as cloud dependence, energy wasting, and delay in the communication, which prevent the real-time collaboration in resource-constrained scenarios. In this paper, we propose the first end-to-end neuromorphic swarm robotics edge computing framework for real-time multi-object detection and tracking that combines bio-inspired spiking neural networks with distributed collective intelligence. We demonstrate that our system obtains 73% reduction in latency using special event-driven communication protocols, 68% gains in energy efficiency with sparse neuromorphic processing and typical coordination between heterogeneous swarms over 200 agents. The adaptive collective intelligence algorithm can realize the flexible reconfiguration of the topology, the autonomous reallocation of the task without centralized control. Experiments show that our approach works 45%X faster than existing methods, and also provides stronger fault tolerability (80% of speed maintained even under 25% agent failures), plus near-linear scalability. This neuromorphic approach allows the autonomous swarm to function in an isolated environment, which promotes application in smart manufacturing, disaster relief, environmental monitoring, and space robots that traditional cloud-based collaborative control cannot perform. Evaluated under standard multi-object tracking (MOT) protocols, we report detection AP@0.5 and LAMR metrics, and tracking MOTA, IDF1, and HOTA performance. Runtime analysis shows per-robot inference FPS and swarm end-to-end latency suitable for real-time deployment.",
+      "abstract_source": "crossref",
+      "abstract_source_url": "https://doi.org/10.17762/jidmis.v3.7599",
+      "figure_url": "",
+      "figure_alt": "Main figure for Neuromorphic Edge Computing Framework for Real-Time Swarm Robotics with Adaptive Collective Intelligence",
+      "authors": [
+        "Mohammadreza Nehzati"
+      ],
+      "published": "2026-12-26",
+      "venue": "Journal of Intelligent Decision Making and Information Science",
+      "publisher": "Auricle Technologies, Pvt., Ltd.",
+      "source": "crossref",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design",
+        "bioinspired_swarm_algorithms"
+      ],
+      "tags": [
+        "algorithm",
+        "control",
+        "reconfiguration",
+        "swarm",
+        "system",
+        "theory"
+      ],
+      "content_types": [
+        "algorithm_design"
+      ],
+      "score": 9.4
+    },
+    {
+      "id": "doi:10.1016/j.robot.2026.105907",
+      "report_id": "robotics_research_20261231_190858",
+      "title": "A survey on multi-robot collaboration and communication: Taxonomy, challenges, and future directions",
+      "url": "https://doi.org/10.1016/j.robot.2026.105907",
+      "doi": "10.1016/j.robot.2026.105907",
+      "doi_url": "https://doi.org/10.1016/j.robot.2026.105907",
+      "summary": "Multi-robot collaboration and communication enable teams of autonomous agents to collectively sense, plan, and act in applications spanning search and rescue, precision agriculture, warehouse logistics, and disaster response. Despite significant algorithmic progress, coordinating large heterogeneous robot teams in bandwidth-constrained, dynamic environments remains challenging. This survey consolidates state-of-the-...",
+      "abstract": "Multi-robot collaboration and communication enable teams of autonomous agents to collectively sense, plan, and act in applications spanning search and rescue, precision agriculture, warehouse logistics, and disaster response. Despite significant algorithmic progress, coordinating large heterogeneous robot teams in bandwidth-constrained, dynamic environments remains challenging. This survey consolidates state-of-the-art advances across communication architectures, task allocation strategies, perception frameworks, and learning paradigms. We present a comprehensive taxonomy organized into three primary dimensions: task allocation and coordination (including Large Language Model (LLM)-based planning and human-in-the-loop interfaces), communication and mapping frameworks (encompassing distributed Simultaneous Localization and Mapping (SLAM), opportunistic protocols, and collaborative perception), and learning and control methods (spanning multi-modal deep reinforcement learning and distributed optimization). Particular emphasis is placed on emerging paradigms including spectral prioritization for bandwidth-efficient SLAM, opportunistic communication for intermittent connectivity, semantic and mechanical interaction, protocol adaptability for agricultural and warehouse applications, and reinforcement learning for dynamic task allocation with infeasible task handling. Our comparative analysis evaluates scalability, communication efficiency, interpretability, and real-world validation across representative frameworks. We identify critical open challenges and outline future research directions toward scalable, interpretable, and trustworthy multi-robot systems deployable in real-world environments.",
+      "abstract_source": "openalex",
+      "abstract_source_url": "https://doi.org/10.1016/j.robot.2026.105907",
+      "figure_url": "",
+      "figure_alt": "Main figure for A survey on multi-robot collaboration and communication: Taxonomy, challenges, and future directions",
+      "authors": [
+        "Owais Ahmed",
+        "Adeel Khalid",
+        "Daniel Byers",
+        "M. Hassan Tanveer"
+      ],
+      "published": "2026-12-24",
+      "venue": "Robotics and Autonomous Systems",
+      "publisher": "Elsevier BV",
+      "source": "openalex",
+      "topics": [
+        "swarm_intelligence_robotics",
+        "engineering_system_design"
+      ],
+      "tags": [
+        "review",
+        "algorithm",
+        "control",
+        "system",
+        "theory",
+        "swarm",
+        "perception"
+      ],
+      "content_types": [
+        "review"
+      ],
+      "score": 8.8
+    },
     {
       "id": "doi:10.1002/aisy.70701",
       "report_id": "robotics_research_20261224_025644",
@@ -983,46 +1177,6 @@
       "score": 9.16
     },
     {
-      "id": "doi:10.1016/j.robot.2026.105859",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "An embodied biohybrid robotic system for robot–insect interaction",
-      "url": "https://doi.org/10.1016/j.robot.2026.105859",
-      "doi": "10.1016/j.robot.2026.105859",
-      "doi_url": "https://doi.org/10.1016/j.robot.2026.105859",
-      "summary": "Robots that can operate inside insect colonies without disturbing natural behaviour are necessary for studying real biological interactions. Microrobotic platforms make this possible by matching the scale, motion, and constraints of the colony environment. In this paper, we present a biohybrid robotic system that integrates queen pose estimation, trajectory control, and an artificial bee agent developed for future r...",
-      "abstract": "Robots that can operate inside insect colonies without disturbing natural behaviour are necessary for studying real biological interactions. Microrobotic platforms make this possible by matching the scale, motion, and constraints of the colony environment. In this paper, we present a biohybrid robotic system that integrates queen pose estimation, trajectory control, and an artificial bee agent developed for future real-world interaction with the queen. The system performs tracking and orientation control tasks, allowing the artificial agent to follow the queen’s trajectory and maintain a position within her frontal sector, which is an important prerequisite for future direct interactions such as feeding. Experimental results demonstrated that the developed robotic system can reproduce queen-like planar motion and maintain a controlled frontal-sector orientation with respect to a moving queen target under dynamic conditions. This work provides a practical experimental setup for future direct robot–queen interaction studies inside honeybee colonies and serves as a first step toward multi-robot biohybrid systems operating over extended periods within hives.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://doi.org/10.1016/j.robot.2026.105859",
-      "figure_url": "",
-      "figure_alt": "Main figure for An embodied biohybrid robotic system for robot–insect interaction",
-      "authors": [
-        "Hang Wang",
-        "Mohsen Zahmatkesh",
-        "Martin Stefanec",
-        "Junyan Hu",
-        "Tomáš Krajník",
-        "Farshad Arvin"
-      ],
-      "published": "2026-11-19",
-      "venue": "Robotics and Autonomous Systems",
-      "publisher": "Elsevier BV",
-      "source": "openalex",
-      "topics": [
-        "swarm_intelligence_robotics"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "embodied_ai",
-        "swarm",
-        "system"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 7.68
-    },
-    {
       "id": "doi:10.3390/biomimetics11110844",
       "report_id": "robotics_research_20261211_174005",
       "title": "A Labeled Random Finite Set Filtering for Distributed Cooperative Navigation of Bio-Inspired Underwater Robot Swarms",
@@ -1098,44 +1252,6 @@
       "score": 8.88
     },
     {
-      "id": "doi:10.1007/s10846-026-02488-5",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "A Novel Virtual Geometry Shadowing Approach For Multi-Robot Formation Control In Dynamic Environments",
-      "url": "https://doi.org/10.1007/s10846-026-02488-5",
-      "doi": "10.1007/s10846-026-02488-5",
-      "doi_url": "https://doi.org/10.1007/s10846-026-02488-5",
-      "summary": "Abstract Existing multi-robot cooperative transport techniques suffer from continuous communication dependency to maintain load-supporting configurations. Leader-Follower schemes require constant communication between robots, while centralized virtual structure approaches demand continuous position feedback. As multi-robot fleets scale up in logistics automation and smart factory environments, continuous inter-robot...",
-      "abstract": "Abstract Existing multi-robot cooperative transport techniques suffer from continuous communication dependency to maintain load-supporting configurations. Leader-Follower schemes require constant communication between robots, while centralized virtual structure approaches demand continuous position feedback. As multi-robot fleets scale up in logistics automation and smart factory environments, continuous inter-robot communication loads the shared wireless channel with control-rate traffic and creates computational bottlenecks, posing critical risks to the stable transport of fragile payloads. This paper proposes the Shadowing technique to resolve this communication dependency. The key innovation is that robots maintain formation and continue transport during communication outages by following a pre-transmitted time-space trajectory of the virtual polygon framework. Each robot independently maintains its assigned position based on pre-stored timestamps. Communication is only required when dynamic obstacles are detected or positional errors exceed thresholds. Through experiments across 16, 200 trials per path planner (3 map types $$\\times $$ × 4 obstacle densities $$\\times $$ × 3 formation methods $$\\times $$ × 3 formation sizes (2, 4, and 6 robots) $$\\times $$ × 150 trials), using Anytime D* as the path planning backbone, Shadowing achieved an average reduction in communication message count of $$93.8\\%$$ 93.8 % , $$94.3\\%$$ 94.3 % , and $$95.5\\%$$ 95.5 % relative to Leader-Follower for 2-, 4-, and 6-robot formations respectively, and $$97.8\\%$$ 97.8 % , $$97.0\\%$$ 97.0 % , and $$97.4\\%$$ 97.4 % relative to Centralized-VS; these communication-reduction figures refer to message counts, and a complementary data-volume analysis is reported as well. In this quantitative campaign, each dynamic obstacle appears at a random time uniformly distributed over 1– $$2\\,\\textrm{s}$$ 2 s and remains static thereafter; continuously moving obstacles are evaluated separately in a physics-based Gazebo study. Shadowing completed missions $$25.0\\%$$ 25.0 % , $$21.2\\%$$ 21.2 % , and $$21.5\\%$$ 21.5 % faster than Leader-Follower across the three formation sizes, while incurring only 4.6– $$10.0\\%$$ 10.0 % longer mission time than Centralized-VS in exchange for a 42– $$48\\%$$ 48 % reduction in formation error. Under the A* path planning baseline, the corresponding figures were $$93.7\\%$$ 93.7 % , $$93.7\\%$$ 93.7 % , and $$94.8\\%$$ 94.8 % message-count reduction relative to Leader-Follower; $$97.8\\%$$ 97.8 % , $$96.8\\%$$ 96.8 % , and $$97.0\\%$$ 97.0 % relative to Centralized-VS; $$19.4\\%$$ 19.4 % – $$23.9\\%$$ 23.9 % faster than Leader-Follower; and 45– $$51\\%$$ 51 % lower formation error than Centralized-VS. The absolute message gap between Shadowing and the baselines grows roughly linearly with the number of robots, since Shadowing’s broadcast count is governed by event rate (initial trajectory, dynamic-obstacle replanning, and realignment) rather than by control frequency, while the reduction ratio remains above $$93\\%$$ 93 % relative to Leader-Follower and above $$96\\%$$ 96 % relative to Centralized-VS across all evaluated formation sizes. Zero mission failures and zero formation collapses were recorded for the Shadowing technique across all conditions under both planners. Throughout all conditions, communication consists of a single initial trajectory broadcast augmented by event-triggered broadcasts for dynamic-obstacle replanning and for realignment when the position error exceeds $$\\varepsilon _{\\max }$$ ε max .",
-      "abstract_source": "crossref",
-      "abstract_source_url": "https://doi.org/10.1007/s10846-026-02488-5",
-      "figure_url": "",
-      "figure_alt": "Main figure for A Novel Virtual Geometry Shadowing Approach For Multi-Robot Formation Control In Dynamic Environments",
-      "authors": [
-        "Hoolark Jung",
-        "Donghyun Lee",
-        "Hyunchul Tae"
-      ],
-      "published": "2026-11-16",
-      "venue": "Journal of Intelligent &amp; Robotic Systems",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 5.78
-    },
-    {
       "id": "doi:10.1007/s12065-026-01285-1",
       "report_id": "robotics_research_20261211_174005",
       "title": "Leveraging fruit fly behavior and adaptive velocity for high-performance swarm robotics: the adaptive velocity inspired robot fruit fly algorithm",
@@ -1205,46 +1321,6 @@
         "algorithm_design"
       ],
       "score": 7.68
-    },
-    {
-      "id": "doi:10.1007/s10846-026-02477-8",
-      "report_id": "robotics_research_20261211_174005",
-      "title": "Deep Learning-Based Fast Inference of Team Performance in Heterogeneous Multi-Robot Systems",
-      "url": "https://doi.org/10.1007/s10846-026-02477-8",
-      "doi": "10.1007/s10846-026-02477-8",
-      "doi_url": "https://doi.org/10.1007/s10846-026-02477-8",
-      "summary": "Abstract The effectiveness of multi-robot teams depends on various factors, including the size of the team, the capabilities of each individual robot, the synergies between them, and the coordination strategies employed. However, current studies on multi-robot task allocation often assume pre-established teams, which results in a focus on optimizing resources rather than designing teams from a diverse range of robot...",
-      "abstract": "Abstract The effectiveness of multi-robot teams depends on various factors, including the size of the team, the capabilities of each individual robot, the synergies between them, and the coordination strategies employed. However, current studies on multi-robot task allocation often assume pre-established teams, which results in a focus on optimizing resources rather than designing teams from a diverse range of robots or selecting the most suitable team from a set of potential configurations. Our research focuses on predicting a team’s performance in a given mission based on its composition. This task has significant implications for selecting or designing multi-robot teams, as it helps to optimize performance while minimizing costs. To this end, we propose a novel fast inference method for estimating team performance using supervised learning in multi-robot task allocation situations. We considered a general multi-robot task allocation issue for spatially distributed missions. For evaluation purposes, we used a large dataset of varied problem instances, two different solvers, and five different team performance metrics derived from the solutions computed by these solvers. The results demonstrate that long short-term memory recurrent neural networks, aided by convolutional layers, can accurately predict team performance metrics such as makespans and intra-team communication metrics derived from the solutions obtained by the two solvers. We also highlight the efficacy of transfer learning in fine-tuning models from a simpler sub-optimal solver to a more complex, optimal solver, demonstrating improved accuracy with reduced training set size and computational burden.",
-      "abstract_source": "crossref",
-      "abstract_source_url": "https://doi.org/10.1007/s10846-026-02477-8",
-      "figure_url": "",
-      "figure_alt": "Main figure for Deep Learning-Based Fast Inference of Team Performance in Heterogeneous Multi-Robot Systems",
-      "authors": [
-        "Mohammed Yusuf Ansari",
-        "Eduardo Feo Flushing",
-        "Mohammed Ishaq",
-        "Mohammed Yaqoob",
-        "Gianni A. Di Caro"
-      ],
-      "published": "2026-11-11",
-      "venue": "Journal of Intelligent &amp; Robotic Systems",
-      "publisher": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "topics": [
-        "swarm_intelligence_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "swarm",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design"
-      ],
-      "score": 5.8
     },
     {
       "id": "doi:10.3390/buildings16224496",
@@ -1319,40 +1395,6 @@
         "algorithm_design"
       ],
       "score": 4.38
-    },
-    {
-      "id": "title:design and development of a reconfigurable multi-mode transformer robot for ground and aerial operations",
-      "report_id": "robotics_research_20261112_203850",
-      "title": "Design and Development of a Reconfigurable Multi-Mode Transformer Robot for Ground and Aerial Operations",
-      "url": "https://ijerst.org/index.php/ijerst/article/view/4825",
-      "doi": "",
-      "doi_url": "",
-      "summary": "The TRANSFORMER-X combines the engineering design of a reconfigurable robotic platform, with the normal ground model, expanded ground model and aerial model. The final system level architecture comprises a set of requirements for mechanical reconfiguration, operator controlled transition between states, ground drive coordination, aerial stabilisation and safety checks based on orientation. It also co-ordinates a com...",
-      "abstract": "The TRANSFORMER-X combines the engineering design of a reconfigurable robotic platform, with the normal ground model, expanded ground model and aerial model. The final system level architecture comprises a set of requirements for mechanical reconfiguration, operator controlled transition between states, ground drive coordination, aerial stabilisation and safety checks based on orientation. It also co-ordinates a common supervisory control mechanism to stop motion, to verify the setup and to switch subsystems on. The design study is conducted based on kinematic, centre of gravity, thrust to weight and energy relations. The operator interface looks like a website, and allows you to choose operating modes, send control commands, check status and see the transformation. The paper describes the known architecture, interface design and requirements for formal verification. The hardware performance of mobility and experimental flight needs to be measured with instrumented prototypes and cannot be derived from the illustration of the interface.",
-      "abstract_source": "openalex",
-      "abstract_source_url": "https://ijerst.org/index.php/ijerst/article/view/4825",
-      "figure_url": "",
-      "figure_alt": "Main figure for Design and Development of a Reconfigurable Multi-Mode Transformer Robot for Ground and Aerial Operations",
-      "authors": [
-        "J. Prakash Patil,Goutha Swagath,Gattadi Abhinay,Mohd. Faizan,Mohd. Arsalan Ali"
-      ],
-      "published": "2026-11-06",
-      "venue": "International Journal of Engineering Research and Science & Technology",
-      "publisher": "",
-      "source": "openalex",
-      "topics": [],
-      "tags": [
-        "control",
-        "reconfiguration",
-        "structure",
-        "system",
-        "theory"
-      ],
-      "content_types": [
-        "algorithm_design",
-        "structure_design"
-      ],
-      "score": 9.0
     },
     {
       "id": "doi:10.1145/3859280",
@@ -1636,37 +1678,6 @@
       "score": 7.1
     },
     {
-      "id": "doi:10.1016/j.robot.2026.105674",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "Layered woven-structure soft actuators for reconfigurable robot",
-      "url": "https://doi.org/10.1016/j.robot.2026.105674",
-      "doi": "10.1016/j.robot.2026.105674",
-      "doi_url": "https://doi.org/10.1016/j.robot.2026.105674",
-      "summary": "Traditional fixed-shape robots face limitations when interacting with objects of varying surface materials, shapes, and stiffness. This study proposes a design that uses origami-inspired technology and soft pneumatic actuators (SPAs) within a woven structure to enable shape transformations and improve adaptability. The layered SPA design, characterized by a dual-axis actuator and an interwoven structure, provides en...",
-      "abstract": "Traditional fixed-shape robots face limitations when interacting with objects of varying surface materials, shapes, and stiffness. This study proposes a design that uses origami-inspired technology and soft pneumatic actuators (SPAs) within a woven structure to enable shape transformations and improve adaptability. The layered SPA design, characterized by a dual-axis actuator and an interwoven structure, provides enhanced mechanical strength, increased payload capacity, and expanded degrees of freedom (DOF) without adding additional joints. The developed actuator, inspired by origami and woven structures, was integrated into the reconfigurable wheels of a mobile robot to enable axis-switchable locomotion and compliant ground contact in unstructured environments. As a proof-of-concept, this approach demonstrates the potential to improve the adaptability and performance of mobile robots, with possible applications in transportation, personal assistance, and exploration.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Layered woven-structure soft actuators for reconfigurable robot",
-      "authors": [
-        "Junsang Jeon",
-        "Yuvin Jun",
-        "Duck-Ho Kim",
-        "Kahye Song"
-      ],
-      "published": "2026-11-01",
-      "venue": "Robotics and Autonomous Systems",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "reconfiguration",
-        "structure"
-      ],
-      "content_types": [],
-      "score": 7.0
-    },
-    {
       "id": "doi:10.1016/j.robot.2026.105648",
       "report_id": "robotics_research_20261105_091707",
       "title": "A compositional approach to verifying modular robotic systems",
@@ -1807,35 +1818,6 @@
         "algorithm_design"
       ],
       "score": 4.58
-    },
-    {
-      "id": "doi:10.1016/j.oceaneng.2026.129074",
-      "report_id": "robotics_research_20261105_091707",
-      "title": "A non-centrosymmetric reconfigurable robot for center-accumulated obstacle crossing in subsea pipelines",
-      "url": "https://doi.org/10.1016/j.oceaneng.2026.129074",
-      "doi": "10.1016/j.oceaneng.2026.129074",
-      "doi_url": "https://doi.org/10.1016/j.oceaneng.2026.129074",
-      "summary": "该记录由 crossref 的公开元数据收录，原始索引未提供摘要。本站依据标题与书目信息将其归入：modular_reconfigurable_robotics。请通过 DOI 或原文链接查看完整摘要。",
-      "abstract": "",
-      "figure_url": "",
-      "figure_alt": "Main figure for A non-centrosymmetric reconfigurable robot for center-accumulated obstacle crossing in subsea pipelines",
-      "authors": [
-        "Liwei Chen",
-        "Weijie Zhu",
-        "Kevin Huang"
-      ],
-      "published": "2026-11-01",
-      "venue": "Ocean Engineering",
-      "publisher": "Elsevier BV",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics"
-      ],
-      "tags": [
-        "reconfiguration"
-      ],
-      "content_types": [],
-      "score": 4.5
     },
     {
       "id": "doi:10.1016/j.measurement.2026.122976",
@@ -2317,47 +2299,6 @@
         "algorithm_design"
       ],
       "score": 8.28
-    },
-    {
-      "id": "doi:10.1093/nsr/nwag643",
-      "report_id": "robotics_research_20261023_011616",
-      "title": "Programming multiconfiguration into bistable robots via traversable energy landscapes",
-      "url": "https://doi.org/10.1093/nsr/nwag643",
-      "doi": "10.1093/nsr/nwag643",
-      "doi_url": "https://doi.org/10.1093/nsr/nwag643",
-      "summary": "Abstract Soft robots using bistable structures often face limitations due to a fixed energy landscape, which restricts their configurational adaptability and functional diversity. To address this challenge, we introduce an energy-landscape-traversing (ELTra) bistable structure that enables on-demand reconstruction of the energy landscape, continuous stabilization of intermediate states, and precise modulation of ene...",
-      "abstract": "Abstract Soft robots using bistable structures often face limitations due to a fixed energy landscape, which restricts their configurational adaptability and functional diversity. To address this challenge, we introduce an energy-landscape-traversing (ELTra) bistable structure that enables on-demand reconstruction of the energy landscape, continuous stabilization of intermediate states, and precise modulation of energy release, capabilities that are challenging to achieve with conventional systems. Based on the established theoretical model of the ELTra bistable structure, we developed an ELTraBot prototype that features four distinct configurations, including two intermediate-stable configurations absent in traditional bistable structures. We further demonstrated the ELTraBot’s remarkable versatility, allowing it to perform nine distinct functions by leveraging its reconfigurable states. This design reduces the need for complex dedicated hardware and significantly simplifies design. Our work establishes a new design method for multifunctional, reconfigurable robots by advancing beyond binary bistability into the realm of continuously programmable materials.",
-      "figure_url": "",
-      "figure_alt": "Main figure for Programming multiconfiguration into bistable robots via traversable energy landscapes",
-      "authors": [
-        "Xin Tong",
-        "Qinghua Yu",
-        "Tianle Zhang",
-        "Chengru Jiang",
-        "Yangkang Jiang",
-        "Yang Yang",
-        "Dong Wang",
-        "Guoying Gu",
-        "Yingtian Li"
-      ],
-      "published": "2026-10-14",
-      "venue": "National Science Review",
-      "publisher": "Oxford University Press",
-      "source": "openalex",
-      "topics": [
-        "modular_reconfigurable_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "structure",
-        "system",
-        "theory",
-        "reconfiguration"
-      ],
-      "content_types": [
-        "structure_design"
-      ],
-      "score": 8.1
     },
     {
       "id": "doi:10.3390/app162010108",
@@ -3942,7 +3883,10 @@
         "swarm",
         "system"
       ],
-      "score": 8.56
+      "score": 8.56,
+      "content_types": [
+        "review"
+      ]
     },
     {
       "id": "doi:10.70917/ijcisim-2026-4922",
@@ -4081,43 +4025,6 @@
       "score": 8.38,
       "figure_source_url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10514-026-10261-8/MediaObjects/10514_2026_10261_Fig1_HTML.png",
       "figure_page_url": "https://link.springer.com/article/10.1007/s10514-026-10261-8"
-    },
-    {
-      "id": "doi:10.1177/09544062261472156",
-      "report_id": "robotics_research_20260821_164520",
-      "title": "A direct-drive air-ground reconfigurable robot for high-agility tri-modal locomotion and payload transport",
-      "url": "https://doi.org/10.1177/09544062261472156",
-      "doi": "10.1177/09544062261472156",
-      "doi_url": "https://doi.org/10.1177/09544062261472156",
-      "summary": "To address the limitations of existing air-ground robots regarding environmental adaptability and structural efficiency, this paper proposes a novel direct-drive reconfigurable robot capable of switching between Unmanned Ground Vehicle (UGV), Unmanned Aerial Vehicle (UAV), and Mobile Inverted Pendulum (MIP) modes. In terms of mechanical design, the system features hollow-shaft direct-drive joints coupled with symmet...",
-      "abstract": "To address the limitations of existing air-ground robots regarding environmental adaptability and structural efficiency, this paper proposes a novel direct-drive reconfigurable robot capable of switching between Unmanned Ground Vehicle (UGV), Unmanned Aerial Vehicle (UAV), and Mobile Inverted Pendulum (MIP) modes. In terms of mechanical design, the system features hollow-shaft direct-drive joints coupled with symmetrically arranged gear-link mechanisms, ensuring a compact layout with high payload capacity. By adopting direct-drive actuation for propulsion, this design eliminates transmission backlash in the driving and balancing loops, while the gear linkages are strictly reserved for quasi-static reconfiguration, which enhances structural rigidity. A hierarchical control architecture is proposed, featuring centroidal MPC planning, unified dynamics feedforward, and a second-order reference model for smooth mode transitions. Experimental validation confirms a rapid mode switching time of within 4 s. The system demonstrates exceptional versatility: high-speed ground mobility (3 m/s) with millimeter-level positioning accuracy, stable aerial payload transport (1.5 kg), and agile near-zero-radius turning in MIP mode. This system effectively resolves structural and adaptability bottlenecks, offering an efficient solution for complex cross-domain operations.",
-      "figure_url": "",
-      "figure_alt": "Main figure for A direct-drive air-ground reconfigurable robot for high-agility tri-modal locomotion and payload transport",
-      "authors": [
-        "Guocai Yang",
-        "Xilei Qu",
-        "Tao Geng",
-        "Bo Zhang",
-        "Chen Xing",
-        "SongHao Piao"
-      ],
-      "published": "2026-08-05",
-      "venue": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
-      "publisher": "SAGE Publications",
-      "source": "crossref",
-      "topics": [
-        "modular_reconfigurable_robotics",
-        "engineering_system_design"
-      ],
-      "tags": [
-        "algorithm",
-        "control",
-        "structure",
-        "system",
-        "theory",
-        "reconfiguration"
-      ],
-      "score": 9.06
     },
     {
       "id": "doi:10.9766/kimst.2026.29.4.454",
